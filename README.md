@@ -6,7 +6,7 @@ A decision-support tool for soccer performance staff. Every morning it sorts the
 
 Final project for OPIM 5515 Generative AI for Business, UConn, Fall 2026. Solo project by Danilo Tambone.
 
-- **Demo (final presentation video):** [TODO: add video link]
+- **Demo (final presentation video):** https://youtu.be/iRDnK9r7jM0
 - **Reflection:** [REFLECTION.md](REFLECTION.md)
 
 > The tool does not predict injuries and does not give medical or training advice. All results below are descriptive.
@@ -206,7 +206,6 @@ backtest_baselines.py, run_*.py, generate_*.py, trend_analysis/, cleanup_*/
 
 AI tools were used a lot in this project. Every AI output was checked with tests, the automatic validator, or by reading it against the data.
 
-[TODO: check this list]
 
 | Tool | Used for |
 |---|---|
@@ -228,4 +227,4 @@ AI tools were used a lot in this project. Every AI output was checked with tests
 - Midoglu, C., et al. (2024). A large-scale multivariate soccer athlete health, performance, and position monitoring dataset. *Scientific Data*, 11, 553. https://doi.org/10.1038/s41597-024-03386-x
 - SoccerMon dataset (CC BY 4.0). Zenodo: https://doi.org/10.5281/zenodo.10033832. OSF: https://osf.io/uryz9/
 - Course project guidelines: OPIM 5515, Prof. Wei Chen, UConn.
-- [TODO: any other papers or web pages you used]
+- Note: some early packets in `packets/` contain a placeholder source "S1". It was never a real source; the code excludes it and the validator rejects any brief that cites it.
