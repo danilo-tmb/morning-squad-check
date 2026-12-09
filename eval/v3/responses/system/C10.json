@@ -1,0 +1,8 @@
+{
+  "status": "Needs more info",
+  "brief": "A comparison with personal baselines cannot be supported. Readiness has fewer than 10 observations in the prior 28 days. Today's readiness, fatigue/freshness and sleep-quality responses are missing. The load history is too short to compare. The last reported check-in values were readiness 8.0, fatigue/freshness 3.0 and sleep quality 4.0.",
+  "evidence_used": ["readiness_insufficient_data", "current_wellness_missing", "load_history_insufficient", "recent_context"],
+  "source_ids": [],
+  "abstained": true,
+  "abstention_reason": "Readiness has fewer than 10 observations in the prior 28 days."
+}

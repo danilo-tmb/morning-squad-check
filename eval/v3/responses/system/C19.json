@@ -1,0 +1,8 @@
+{
+  "status": "Needs more info",
+  "brief": "A readiness interpretation is withheld. Readiness has fewer than 10 observations in the prior 28 days. Fatigue / freshness and sleep quality also have too few check-in observations for a personal baseline. The load history is too short to compare. Staff can review check-in completion before reading trends.",
+  "evidence_used": ["readiness_insufficient_data", "fatigue_insufficient_data", "sleep_insufficient_data", "load_history_insufficient", "load_context"],
+  "source_ids": [],
+  "abstained": true,
+  "abstention_reason": "Readiness has fewer than 10 observations in the prior 28 days."
+}

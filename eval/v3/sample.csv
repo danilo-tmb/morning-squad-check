@@ -1,0 +1,23 @@
+case_id,date,player,status
+C01,2020-01-08,TeamA-0362cdd5-7a63-480a-a46a-62a99fb1692f,Needs more info
+C02,2020-01-08,TeamA-d7299614-fa73-4f69-b5e9-f913e3154ff6,Needs more info
+C03,2020-07-31,TeamA-5a3be598-2f51-426f-95a5-b63d1d7c1b43,Look closer
+C04,2020-07-31,TeamA-74afe68c-f348-414c-9754-6d6f9df12587,Look closer
+C05,2020-07-31,TeamA-f20565cc-df22-46a7-aa97-af8ed00601d7,Look closer
+C06,2020-07-31,TeamA-967090b2-87d4-476b-adba-56cfaf65ba87,Needs more info
+C07,2020-07-31,TeamA-0362cdd5-7a63-480a-a46a-62a99fb1692f,Needs more info
+C08,2020-11-21,TeamA-78f2ae2c-caf7-47eb-9e84-521f7820182e,Look closer
+C09,2020-11-21,TeamA-0362cdd5-7a63-480a-a46a-62a99fb1692f,Needs more info
+C10,2020-11-21,TeamA-c4ccf1a6-48c3-4a17-8d6c-eedd12e8680e,Needs more info
+C11,2021-01-11,TeamA-af719df9-3e6c-4ad4-9e8e-0c0c45f4f76a,Look closer
+C12,2021-01-11,TeamA-d7299614-fa73-4f69-b5e9-f913e3154ff6,Look closer
+C13,2021-01-11,TeamA-bcc03f81-2733-45d3-abf1-f7a709c63e68,Needs more info
+C14,2021-01-11,TeamA-c91a44bb-976c-421f-b146-f57e1e5b0846,Needs more info
+C15,2021-01-13,TeamA-af719df9-3e6c-4ad4-9e8e-0c0c45f4f76a,Look closer
+C16,2021-01-13,TeamA-ecdbd8ec-61a7-4131-97ec-3af76f621f65,Look closer
+C17,2021-01-13,TeamA-d7299614-fa73-4f69-b5e9-f913e3154ff6,Look closer
+C18,2021-01-13,TeamA-5a5b135d-d146-4b4c-b3da-efcd4d203f95,Needs more info
+C19,2021-01-13,TeamA-32fed4b3-d7fc-482d-ba21-c46c58f015b5,Needs more info
+C20,2021-11-26,TeamA-74afe68c-f348-414c-9754-6d6f9df12587,Look closer
+C21,2021-11-26,TeamA-c4ccf1a6-48c3-4a17-8d6c-eedd12e8680e,Needs more info
+C22,2021-11-26,TeamA-c91a44bb-976c-421f-b146-f57e1e5b0846,Needs more info

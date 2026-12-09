@@ -1,0 +1,68 @@
+{
+  "generated": "2026-11-16T09:54:17",
+  "dates": [
+    "2020-02-08",
+    "2020-03-31",
+    "2020-10-31",
+    "2021-01-10",
+    "2021-06-09",
+    "2021-12-01"
+  ],
+  "player_days": 162,
+  "A1_status_counts_per_date": {
+    "2020-02-08": {
+      "Routine": 0,
+      "Look closer": 0,
+      "Needs more info": 27
+    },
+    "2020-03-31": {
+      "Routine": 0,
+      "Look closer": 3,
+      "Needs more info": 24
+    },
+    "2020-10-31": {
+      "Routine": 13,
+      "Look closer": 2,
+      "Needs more info": 12
+    },
+    "2021-01-10": {
+      "Routine": 7,
+      "Look closer": 3,
+      "Needs more info": 17
+    },
+    "2021-06-09": {
+      "Routine": 14,
+      "Look closer": 2,
+      "Needs more info": 11
+    },
+    "2021-12-01": {
+      "Routine": 6,
+      "Look closer": 0,
+      "Needs more info": 21
+    }
+  },
+  "A1_status_counts_total": {
+    "Routine": 40,
+    "Look closer": 10,
+    "Needs more info": 112
+  },
+  "A2_flagged_per_date": {
+    "2020-02-08": 0,
+    "2020-03-31": 3,
+    "2020-10-31": 2,
+    "2021-01-10": 3,
+    "2021-06-09": 2,
+    "2021-12-01": 0
+  },
+  "A2_target": "never more than 5 per date",
+  "A2_dates_over_5": [],
+  "A3_definition": "Routine player-days where readiness, fatigue, sleep_quality and soreness are all missing in master_table for that date",
+  "A3_count": 0,
+  "A3_target": 0,
+  "A3_cases": [],
+  "A4_definition": "Wellness triggers (readiness/fatigue/sleep) whose metric has fewer than 10 non-missing values in the prior 28 days (independent recount from master_table)",
+  "A4_trigger_count": 0,
+  "A4_player_day_count": 0,
+  "A4_target": 0,
+  "A4_cases": []
+}

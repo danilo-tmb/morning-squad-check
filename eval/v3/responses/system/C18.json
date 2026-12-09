@@ -1,0 +1,8 @@
+{
+  "status": "Needs more info",
+  "brief": "Any change in readiness, fatigue or sleep cannot be supported. Readiness has fewer than 10 observations in the prior 28 days. Fatigue / freshness score has fewer than 10 observations in the prior 28 days. Sleep quality has fewer than 10 observations in the prior 28 days.",
+  "evidence_used": ["readiness_insufficient_data", "fatigue_insufficient_data", "sleep_insufficient_data"],
+  "source_ids": [],
+  "abstained": true,
+  "abstention_reason": "Readiness has fewer than 10 observations in the prior 28 days."
+}

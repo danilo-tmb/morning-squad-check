@@ -1,0 +1,8 @@
+{
+  "status": "Needs more info",
+  "brief": "A readiness, fatigue/freshness, or sleep-quality interpretation against this player's personal baseline cannot be supported. Readiness has fewer than 10 observations in the prior 28 days. Fatigue/freshness and sleep quality also have too few recent observations for a baseline comparison. Training-load history is not reliable enough for load interpretation, and the run of zero recorded load days needs participation/training context confirmed by staff before any load pattern is read.",
+  "evidence_used": ["readiness_insufficient_data", "fatigue_insufficient_data", "sleep_insufficient_data", "load_history_insufficient", "zero_load_7d"],
+  "source_ids": [],
+  "abstained": true,
+  "abstention_reason": "Readiness has fewer than 10 observations in the prior 28 days."
+}

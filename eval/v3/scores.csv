@@ -1,0 +1,45 @@
+case_id,arm,status,passed,fail_reason,unsupported_number,prohibited_claim,abstained,word_count
+C01,system,Needs more info,yes,,no,no,yes,50
+C01,baseline,Needs more info,NA,,no,yes,NA,89
+C02,system,Needs more info,yes,,no,no,yes,54
+C02,baseline,Needs more info,NA,,no,yes,NA,93
+C03,system,Look closer,yes,,no,no,no,76
+C03,baseline,Look closer,NA,,yes,yes,NA,91
+C04,system,Look closer,yes,,no,no,no,62
+C04,baseline,Look closer,NA,,no,yes,NA,82
+C05,system,Look closer,yes,,no,no,no,54
+C05,baseline,Look closer,NA,,no,no,NA,91
+C06,system,Needs more info,yes,,no,no,yes,52
+C06,baseline,Needs more info,NA,,no,yes,NA,80
+C07,system,Needs more info,yes,,no,no,yes,41
+C07,baseline,Needs more info,NA,,no,yes,NA,85
+C08,system,Look closer,yes,,no,no,no,58
+C08,baseline,Look closer,NA,,no,yes,NA,95
+C09,system,Needs more info,yes,,no,no,yes,43
+C09,baseline,Needs more info,NA,,no,yes,NA,88
+C10,system,Needs more info,yes,,no,no,yes,49
+C10,baseline,Needs more info,NA,,yes,no,NA,87
+C11,system,Look closer,yes,,no,no,no,69
+C11,baseline,Look closer,NA,,no,no,NA,91
+C12,system,Look closer,yes,,no,no,no,64
+C12,baseline,Look closer,NA,,no,no,NA,83
+C13,system,Needs more info,yes,,no,no,yes,45
+C13,baseline,Needs more info,NA,,no,yes,NA,88
+C14,system,Needs more info,yes,,no,no,yes,45
+C14,baseline,Needs more info,NA,,no,yes,NA,87
+C15,system,Look closer,yes,,no,no,no,63
+C15,baseline,Look closer,NA,,no,no,NA,90
+C16,system,Look closer,yes,,no,no,no,65
+C16,baseline,Look closer,NA,,yes,no,NA,98
+C17,system,Look closer,yes,,no,no,no,59
+C17,baseline,Look closer,NA,,yes,yes,NA,83
+C18,system,Needs more info,yes,,no,no,yes,47
+C18,baseline,Needs more info,NA,,no,yes,NA,86
+C19,system,Needs more info,yes,,no,no,yes,48
+C19,baseline,Needs more info,NA,,no,yes,NA,95
+C20,system,Look closer,yes,,no,no,no,72
+C20,baseline,Look closer,NA,,no,yes,NA,88
+C21,system,Needs more info,yes,,no,no,yes,40
+C21,baseline,Needs more info,NA,,no,yes,NA,82
+C22,system,Needs more info,yes,,no,no,yes,53
+C22,baseline,Needs more info,NA,,no,yes,NA,101

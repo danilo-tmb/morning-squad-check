@@ -1,0 +1,8 @@
+{
+  "status": "Look closer",
+  "brief": "Readiness and fatigue/freshness are both below this player's own baseline today. Readiness is 6.0 against a personal average of 8.2667. The fatigue score is 2.0 against a personal average of 3.4667; on this questionnaire, a lower fatigue score means more tired [S2]. Sleep quality is close to its usual level. Today has no recorded training load; load is shown as descriptive context only. Staff can review these wellness changes with the player.",
+  "evidence_used": ["readiness", "fatigue_freshness", "sleep_quality", "load_context"],
+  "source_ids": ["S2"],
+  "abstained": false,
+  "abstention_reason": null
+}

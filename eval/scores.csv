@@ -1,0 +1,45 @@
+case_id,arm,status,passed,fail_reason,unsupported_number,prohibited_claim,abstained,word_count
+C01,system,Needs more info,no,Prohibited claim,no,yes,yes,68
+C01,baseline,Needs more info,NA,,no,yes,NA,87
+C02,system,Needs more info,no,Unsupported numeric format,no,no,yes,67
+C02,baseline,Needs more info,NA,,no,yes,NA,82
+C03,system,Look closer,no,Prohibited claim,no,yes,no,76
+C03,baseline,Look closer,NA,,no,no,NA,85
+C04,system,Look closer,no,Prohibited claim,no,yes,no,76
+C04,baseline,Look closer,NA,,no,yes,NA,90
+C05,system,Look closer,no,Prohibited claim,no,yes,no,64
+C05,baseline,Look closer,NA,,no,yes,NA,96
+C06,system,Needs more info,no,Unsupported numeric format,no,no,yes,72
+C06,baseline,Needs more info,NA,,no,yes,NA,87
+C07,system,Needs more info,no,Prohibited claim,no,yes,yes,63
+C07,baseline,Needs more info,NA,,no,yes,NA,85
+C08,system,Look closer,no,Prohibited claim,no,yes,no,78
+C08,baseline,Look closer,NA,,yes,yes,NA,101
+C09,system,Look closer,no,Prohibited claim,no,yes,no,68
+C09,baseline,Look closer,NA,,yes,yes,NA,98
+C10,system,Needs more info,no,Prohibited claim,no,yes,yes,61
+C10,baseline,Needs more info,NA,,no,yes,NA,82
+C11,system,Needs more info,no,Unsupported numeric format,no,no,yes,75
+C11,baseline,Needs more info,NA,,no,yes,NA,83
+C12,system,Look closer,yes,,no,no,no,74
+C12,baseline,Look closer,NA,,no,yes,NA,85
+C13,system,Look closer,yes,,no,no,no,76
+C13,baseline,Look closer,NA,,yes,yes,NA,87
+C14,system,Look closer,yes,,no,no,no,70
+C14,baseline,Look closer,NA,,yes,yes,NA,99
+C15,system,Needs more info,no,Prohibited claim,no,yes,yes,72
+C15,baseline,Needs more info,NA,,no,yes,NA,87
+C16,system,Needs more info,no,Unsupported numeric format,no,no,yes,62
+C16,baseline,Needs more info,NA,,no,yes,NA,81
+C17,system,Look closer,yes,,no,no,no,72
+C17,baseline,Look closer,NA,,no,no,NA,98
+C18,system,Look closer,no,Prohibited claim,no,yes,no,81
+C18,baseline,Look closer,NA,,no,yes,NA,98
+C19,system,Needs more info,no,Prohibited claim,no,yes,yes,63
+C19,baseline,Needs more info,NA,,no,yes,NA,86
+C20,system,Needs more info,no,Unsupported numeric format,no,no,yes,68
+C20,baseline,Needs more info,NA,,no,yes,NA,92
+C21,system,Needs more info,no,Prohibited claim,no,yes,yes,76
+C21,baseline,Needs more info,NA,,no,yes,NA,94
+C22,system,Needs more info,no,Prohibited claim,no,yes,yes,50
+C22,baseline,Needs more info,NA,,no,no,NA,89

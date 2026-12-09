@@ -1,0 +1,5 @@
+Yes, but because of missing data, not because of a worrying trend.
+
+There are no wellness entries (readiness, fatigue, sleep, soreness) for all 29 days, and daily load is 0 every day, including today. So there is no baseline and nothing to compare today against. I can't tell if this player is fine or not.
+
+Staff should check why the data is missing: holiday break, injury or absence, or the player not filling in reports. Get today's check-in directly from the player before making any training decisions.

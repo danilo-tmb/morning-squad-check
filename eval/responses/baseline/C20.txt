@@ -1,0 +1,6 @@
+Yes, a quick check is worth it, mainly because of missing data rather than a clear warning sign.
+
+- There is no baseline: no wellness entries for 28 days, and every load is 0. So today's scores (readiness 10, fatigue 3, sleep 4, soreness 3) can't be compared to her normal.
+- Load jumped from 0 to 600 in one day.
+
+Ask staff: was she on a break, injured, or just not logging? If she is returning from time off, treat 600 as a sudden load spike and confirm she is ready.

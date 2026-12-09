@@ -1,0 +1,8 @@
+Yes, a short check-in makes sense today.
+
+- Readiness 6 ties the player's lowest in 28 days (usually 7-10).
+- Fatigue 2 is the lowest they have reported (usually 3-4).
+- It comes the day after a heavy session (1,140, near their highest load).
+- Sleep (4) and soreness (2) look normal for them.
+
+Caveats: wellness is missing on 13 of the 28 baseline days. I'm also assuming higher fatigue scores mean "fresher" (SoccerMon scale). This means "talk to the player," not an injury prediction.

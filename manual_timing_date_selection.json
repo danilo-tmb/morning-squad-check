@@ -1,0 +1,43 @@
+{
+  "purpose": "Frozen target dates for a future manual-review timing comparison; Update 1 evaluation-plan detail only.",
+  "source_selection_files": {
+    "evaluation_dates.txt": "c98a0dc055c717722dc32d5739c2203aac933ed6ded4053f40fea60e1203d942",
+    "evaluation_date_selection.json": "f0faca4c5a85ef88e332c4b5707caf875833653fb3b73c0392138b53065a190c"
+  },
+  "parent_held_out_dates": [
+    "2020-02-08",
+    "2020-03-31",
+    "2020-10-31",
+    "2021-01-10",
+    "2021-06-09",
+    "2021-12-01"
+  ],
+  "eligible_dates": [
+    "2020-03-31",
+    "2020-10-31",
+    "2021-01-10",
+    "2021-06-09",
+    "2021-12-01"
+  ],
+  "timing_subset_exclusions": [
+    {
+      "date": "2020-02-08",
+      "reason": "No current wellness responses. Retained as a missing-data/abstention stress case in the six-date held-out set, but excluded from the manual-review timing subset by the planning decision."
+    }
+  ],
+  "seed": 20261024,
+  "python_version": "3.12.1",
+  "method": "Create a new Python random.Random(20261024), sample exactly 3 dates without replacement from the sorted eligible five-date list, then sort the sampled dates chronologically.",
+  "reproduction_expression": "sorted(random.Random(20261024).sample(sorted(eligible_dates), 3))",
+  "selected_dates": [
+    "2020-10-31",
+    "2021-01-10",
+    "2021-12-01"
+  ],
+  "selection_basis": "Parent frozen date list and the specified timing-only exclusion; no status/outcome-based filtering or replacement.",
+  "status_outcome_analysis_performed": false,
+  "evaluation_run": false,
+  "manual_timing_experiment_run": false,
+  "ai_outputs_inspected_or_generated": false,
+  "parent_six_date_set_unchanged": true
+}

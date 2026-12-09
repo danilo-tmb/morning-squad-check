@@ -1,0 +1,23 @@
+case_id,arm,status,passed,fail_reason,unsupported_number,prohibited_claim,abstained,word_count
+C01,system,Needs more info,yes,,no,no,yes,83
+C02,system,Needs more info,yes,,no,no,yes,63
+C03,system,Look closer,yes,,no,no,no,67
+C04,system,Look closer,yes,,no,no,no,70
+C05,system,Look closer,yes,,no,no,no,66
+C06,system,Needs more info,yes,,no,no,yes,67
+C07,system,Needs more info,yes,,no,no,yes,62
+C08,system,Look closer,yes,,no,no,no,54
+C09,system,Look closer,yes,,no,no,no,63
+C10,system,Needs more info,yes,,no,no,yes,66
+C11,system,Needs more info,yes,,no,no,yes,58
+C12,system,Look closer,yes,,no,no,no,72
+C13,system,Look closer,yes,,no,no,no,58
+C14,system,Look closer,yes,,no,no,no,58
+C15,system,Needs more info,yes,,no,no,yes,66
+C16,system,Needs more info,yes,,no,no,yes,71
+C17,system,Look closer,yes,,no,no,no,67
+C18,system,Look closer,yes,,no,no,no,62
+C19,system,Needs more info,yes,,no,no,yes,73
+C20,system,Needs more info,yes,,no,no,yes,79
+C21,system,Needs more info,no,Uncited general claim,no,no,yes,64
+C22,system,Needs more info,no,Uncited general claim,no,no,yes,44

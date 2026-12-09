@@ -1,0 +1,8 @@
+Not a priority today, but a quick check-in is reasonable.
+
+- Readiness 9 and sleep 3 are within the player's usual range.
+- Soreness 4 is above the usual 3, and fatigue 2 is below the usual 3. Both values appeared before in this window, so neither is unusual alone.
+- Load 480 is typical (range 0-680).
+- Wellness is missing on 3 of 28 days, a minor gap.
+
+Check which way the fatigue and soreness scales run before reading those two values.

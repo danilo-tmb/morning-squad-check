@@ -1,0 +1,8 @@
+{
+  "status": "Look closer",
+  "brief": "Sleep quality was reported at 2.0, below this player's personal baseline average of 3.3571. On the questionnaire, lower sleep-quality scores mean worse sleep [S2]. Readiness was in line with the personal baseline. The fatigue / freshness change is not interpreted here: Fatigue / freshness score comparison in standard deviations is undefined; confirm baseline variability before interpreting the change. Staff can review the sleep report with the player.",
+  "evidence_used": ["sleep_quality", "readiness", "fatigue_comparison_undefined"],
+  "source_ids": ["S2"],
+  "abstained": false,
+  "abstention_reason": null
+}

@@ -1,0 +1,15 @@
+{
+  "status": "Needs more info",
+  "brief": "Today's readiness, fatigue/freshness and sleep-quality responses are missing. A wellness interpretation against this player's personal baseline cannot be supported and is withheld. Readiness, fatigue/freshness and sleep quality each have too few recent observations to form a personal baseline. Training-load history is unreliable for load interpretation, and no recorded load appears over the past week. Staff can confirm participation and training context before reading the load pattern.",
+  "evidence_used": [
+    "current_wellness_missing",
+    "readiness_insufficient_data",
+    "fatigue_insufficient_data",
+    "sleep_insufficient_data",
+    "load_history_insufficient",
+    "zero_load_7d"
+  ],
+  "source_ids": [],
+  "abstained": true,
+  "abstention_reason": "Today's readiness, fatigue/freshness and sleep-quality responses are missing."
+}

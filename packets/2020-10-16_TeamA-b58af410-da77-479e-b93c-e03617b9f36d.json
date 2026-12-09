@@ -1,0 +1,134 @@
+{
+  "format_version": 2,
+  "date": "2020-10-16",
+  "player": "TeamA-b58af410-da77-479e-b93c-e03617b9f36d",
+  "status": "Routine",
+  "flagged": false,
+  "score": 0.0,
+  "reasons": [
+    "NO_SIGNIFICANT_DEVIATION"
+  ],
+  "warnings": [],
+  "trigger_evidence": [],
+  "evidence": {
+    "readiness": {
+      "metric": "readiness",
+      "status": "ok",
+      "value": 7.0,
+      "average": 6.4615,
+      "diff": 0.5385,
+      "std": 0.7606,
+      "n_days": 26,
+      "adequate": true,
+      "signed_z": 0.708,
+      "triggered": false,
+      "reason": null,
+      "trend_7d": [
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        7.0,
+        7.0,
+        7.0
+      ]
+    },
+    "fatigue_freshness": {
+      "metric": "fatigue",
+      "status": "ok",
+      "value": 3.0,
+      "average": 2.8462,
+      "diff": 0.1538,
+      "std": 0.3679,
+      "n_days": 26,
+      "adequate": true,
+      "signed_z": 0.4181,
+      "triggered": false,
+      "reason": null,
+      "trend_7d": [
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ]
+    },
+    "sleep_quality": {
+      "metric": "sleep",
+      "status": "ok",
+      "value": 3.0,
+      "average": 2.9615,
+      "diff": 0.0385,
+      "std": 0.8709,
+      "n_days": 26,
+      "adequate": true,
+      "signed_z": 0.0442,
+      "triggered": false,
+      "reason": null,
+      "trend_7d": [
+        3.0,
+        2.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        3.0
+      ]
+    },
+    "load_context": {
+      "adequate": true,
+      "descriptive_only": true,
+      "history": {
+        "player": "TeamA-b58af410-da77-479e-b93c-e03617b9f36d",
+        "date": "2020-10-16",
+        "nonzero_days": 23,
+        "window_days": 28,
+        "reliable": true,
+        "zero_load_days_last_7": 2
+      },
+      "comparison": {
+        "status": "ok",
+        "value": 150.0,
+        "average": 356.7857,
+        "diff": -206.7857,
+        "std": 269.9527,
+        "n_days": 28
+      },
+      "trend_7d": [
+        320.0,
+        0.0,
+        480.0,
+        450.0,
+        480.0,
+        540.0,
+        150.0
+      ]
+    },
+    "recent_context": {
+      "descriptive_only": true,
+      "window_days": 7,
+      "wellness_days_reported": 7,
+      "wellness_days_missing": 0,
+      "today_wellness_reported": true,
+      "days_since_last_wellness_report": 0,
+      "load_days_recorded": 7,
+      "load_days_missing": 0,
+      "load_active_days": 6,
+      "load_total_recorded_days": 2420.0,
+      "typical_7_day_load": 2497.5
+    }
+  },
+  "trend_dates": [
+    "2020-10-10",
+    "2020-10-11",
+    "2020-10-12",
+    "2020-10-13",
+    "2020-10-14",
+    "2020-10-15",
+    "2020-10-16"
+  ],
+  "sources": [],
+  "prototype_threshold": 1.5
+}

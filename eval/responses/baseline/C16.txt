@@ -1,0 +1,3 @@
+Yes, but because of missing data, not a sign of a problem. This player has no wellness answers (readiness, fatigue, sleep, soreness) for today or any of the previous 28 days, and daily load is 0 on every day. So there is no baseline to compare against and nothing to judge today.
+
+The zeros may mean a holiday break, injury, absence, or simply no logging. Staff should check the player's status and whether the data was recorded, before drawing any conclusion.

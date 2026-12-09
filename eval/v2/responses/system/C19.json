@@ -1,0 +1,8 @@
+{
+  "status": "Needs more info",
+  "brief": "Today's readiness, fatigue/freshness and sleep-quality responses are missing. A comparison with this player's personal baselines cannot be supported. Readiness, fatigue/freshness and sleep quality each have fewer than 10 observations in the prior 28 days. Training-load history is also limited, and the last week shows no recorded load; staff can confirm participation and training context before reading the load pattern. SoccerMon wellness responses are self-reported, and the dataset contains days without submitted responses [S2].",
+  "evidence_used": ["current_wellness_missing", "readiness_insufficient_data", "fatigue_insufficient_data", "sleep_insufficient_data", "load_history_insufficient", "zero_load_7d"],
+  "source_ids": ["S2"],
+  "abstained": true,
+  "abstention_reason": "Today's readiness, fatigue/freshness and sleep-quality responses are missing."
+}

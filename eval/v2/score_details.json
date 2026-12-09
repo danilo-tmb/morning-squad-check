@@ -1,0 +1,156 @@
+[
+  {
+    "case_id": "C01",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C02",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C03",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C04",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C05",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C06",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C07",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C08",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C09",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C10",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C11",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C12",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C13",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C14",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C15",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C16",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C17",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C18",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C19",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C20",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C21",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C22",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  }
+]

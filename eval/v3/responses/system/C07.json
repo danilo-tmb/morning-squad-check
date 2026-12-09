@@ -1,0 +1,8 @@
+{
+  "status": "Needs more info",
+  "brief": "Today's readiness, fatigue/freshness and sleep-quality responses are missing. No check-in was reported in the last 7 days, so the wellness interpretation is withheld. The load history is too short to compare, with no recorded load; staff can confirm the training context.",
+  "evidence_used": ["current_wellness_missing", "recent_context", "load_history_insufficient", "zero_load_7d"],
+  "source_ids": [],
+  "abstained": true,
+  "abstention_reason": "Today's readiness, fatigue/freshness and sleep-quality responses are missing."
+}

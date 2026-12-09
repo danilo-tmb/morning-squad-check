@@ -1,0 +1,276 @@
+{
+  "date": "2020-06-22",
+  "player": "TeamA-af719df9-3e6c-4ad4-9e8e-0c0c45f4f76a",
+  "status": "Look closer",
+  "score": 2.2162,
+  "reasons": [
+    "FATIGUE_DEVIATION",
+    "SLEEP_DEVIATION"
+  ],
+  "flagged": true,
+  "triage": {
+    "player": "TeamA-af719df9-3e6c-4ad4-9e8e-0c0c45f4f76a",
+    "date": "2020-06-22",
+    "status": "Look closer",
+    "score": 2.2162,
+    "reasons": [
+      "FATIGUE_DEVIATION",
+      "SLEEP_DEVIATION"
+    ],
+    "raw_tools": {
+      "load_reliability": {
+        "player": "TeamA-af719df9-3e6c-4ad4-9e8e-0c0c45f4f76a",
+        "date": "2020-06-22",
+        "nonzero_days": 26,
+        "window_days": 28,
+        "reliable": true,
+        "zero_load_days_last_7": 0
+      },
+      "baseline_compare": {
+        "readiness": {
+          "status": "ok",
+          "value": 7.0,
+          "average": 7.178571428571429,
+          "diff": -0.17857142857142883,
+          "std": 0.9048663264720755,
+          "n_days": 28
+        },
+        "soreness": {
+          "status": "ok",
+          "value": 2.0,
+          "average": 2.5357142857142856,
+          "diff": -0.5357142857142856,
+          "std": 0.6929348671835834,
+          "n_days": 28
+        },
+        "fatigue": {
+          "status": "ok",
+          "value": 2.0,
+          "average": 3.4642857142857144,
+          "diff": -1.4642857142857144,
+          "std": 0.6929348671835833,
+          "n_days": 28
+        },
+        "sleep": {
+          "status": "ok",
+          "value": 2.0,
+          "average": 3.5357142857142856,
+          "diff": -1.5357142857142856,
+          "std": 0.6929348671835833,
+          "n_days": 28
+        },
+        "daily_load": {
+          "status": "ok",
+          "value": 140.0,
+          "average": 460.35714285714283,
+          "diff": -320.35714285714283,
+          "std": 252.81353314188414,
+          "n_days": 28
+        }
+      },
+      "trend_7d": {
+        "dates": [
+          "2020-06-16",
+          "2020-06-17",
+          "2020-06-18",
+          "2020-06-19",
+          "2020-06-20",
+          "2020-06-21",
+          "2020-06-22"
+        ],
+        "readiness": [
+          8.0,
+          7.0,
+          6.0,
+          7.0,
+          8.0,
+          5.0,
+          7.0
+        ],
+        "soreness": [
+          2.0,
+          3.0,
+          3.0,
+          3.0,
+          2.0,
+          2.0,
+          2.0
+        ],
+        "fatigue": [
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          2.0,
+          2.0
+        ],
+        "sleep": [
+          4.0,
+          3.0,
+          2.0,
+          4.0,
+          4.0,
+          2.0,
+          2.0
+        ],
+        "daily_load": [
+          700.0,
+          540.0,
+          180.0,
+          180.0,
+          630.0,
+          150.0,
+          140.0
+        ],
+        "acwr": [
+          1.115130442791683,
+          0.9887640449438202,
+          0.9549843570640798,
+          0.8716469570233633,
+          0.8316534885741593,
+          0.8782040142497176,
+          0.8269018743109151
+        ]
+      }
+    }
+  },
+  "load_reliability": {
+    "player": "TeamA-af719df9-3e6c-4ad4-9e8e-0c0c45f4f76a",
+    "date": "2020-06-22",
+    "nonzero_days": 26,
+    "window_days": 28,
+    "reliable": true,
+    "zero_load_days_last_7": 0
+  },
+  "baseline_compare": {
+    "readiness": {
+      "status": "ok",
+      "value": 7.0,
+      "average": 7.178571428571429,
+      "diff": -0.17857142857142883,
+      "std": 0.9048663264720755,
+      "n_days": 28
+    },
+    "soreness": {
+      "status": "ok",
+      "value": 2.0,
+      "average": 2.5357142857142856,
+      "diff": -0.5357142857142856,
+      "std": 0.6929348671835834,
+      "n_days": 28
+    },
+    "fatigue": {
+      "status": "ok",
+      "value": 2.0,
+      "average": 3.4642857142857144,
+      "diff": -1.4642857142857144,
+      "std": 0.6929348671835833,
+      "n_days": 28
+    },
+    "sleep": {
+      "status": "ok",
+      "value": 2.0,
+      "average": 3.5357142857142856,
+      "diff": -1.5357142857142856,
+      "std": 0.6929348671835833,
+      "n_days": 28
+    },
+    "daily_load": {
+      "status": "ok",
+      "value": 140.0,
+      "average": 460.35714285714283,
+      "diff": -320.35714285714283,
+      "std": 252.81353314188414,
+      "n_days": 28
+    }
+  },
+  "trend_7d": {
+    "dates": [
+      "2020-06-16",
+      "2020-06-17",
+      "2020-06-18",
+      "2020-06-19",
+      "2020-06-20",
+      "2020-06-21",
+      "2020-06-22"
+    ],
+    "readiness": [
+      8.0,
+      7.0,
+      6.0,
+      7.0,
+      8.0,
+      5.0,
+      7.0
+    ],
+    "soreness": [
+      2.0,
+      3.0,
+      3.0,
+      3.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "fatigue": [
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      2.0,
+      2.0
+    ],
+    "sleep": [
+      4.0,
+      3.0,
+      2.0,
+      4.0,
+      4.0,
+      2.0,
+      2.0
+    ],
+    "daily_load": [
+      700.0,
+      540.0,
+      180.0,
+      180.0,
+      630.0,
+      150.0,
+      140.0
+    ],
+    "acwr": [
+      1.115130442791683,
+      0.9887640449438202,
+      0.9549843570640798,
+      0.8716469570233633,
+      0.8316534885741593,
+      0.8782040142497176,
+      0.8269018743109151
+    ]
+  },
+  "search_sources": {
+    "training load monitoring": [
+      {
+        "id": "S1",
+        "citation": "Placeholder Citation: Sports Science & Medicine Author Group (2024). Workload Monitoring and Injury Risk Guidelines in Professional Football. Journal of Sports Sciences, 0(0), 1-10.",
+        "summary": "Placeholder summary: Monitoring daily training load, acute:chronic workload ratio (ACWR), and athlete-reported subjective wellness (fatigue, soreness, sleep, readiness) to manage training adaptations and flag sudden spikes or uncharacteristic deviations."
+      }
+    ],
+    "subjective wellness": [
+      {
+        "id": "S1",
+        "citation": "Placeholder Citation: Sports Science & Medicine Author Group (2024). Workload Monitoring and Injury Risk Guidelines in Professional Football. Journal of Sports Sciences, 0(0), 1-10.",
+        "summary": "Placeholder summary: Monitoring daily training load, acute:chronic workload ratio (ACWR), and athlete-reported subjective wellness (fatigue, soreness, sleep, readiness) to manage training adaptations and flag sudden spikes or uncharacteristic deviations."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "citation": "Placeholder Citation: Sports Science & Medicine Author Group (2024). Workload Monitoring and Injury Risk Guidelines in Professional Football. Journal of Sports Sciences, 0(0), 1-10.",
+      "summary": "Placeholder summary: Monitoring daily training load, acute:chronic workload ratio (ACWR), and athlete-reported subjective wellness (fatigue, soreness, sleep, readiness) to manage training adaptations and flag sudden spikes or uncharacteristic deviations."
+    }
+  ]
+}

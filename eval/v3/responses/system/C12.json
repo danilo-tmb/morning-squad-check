@@ -1,0 +1,8 @@
+{
+  "status": "Look closer",
+  "brief": "Fatigue/freshness is the review trigger. Today's fatigue score is 2.0, below this player's personal baseline of 2.84. On this check-in scale, a lower fatigue score means feeling more tired [S2]. Readiness and sleep quality did not trigger review. Staff can review this change. Over the recent week, recorded load was 2610.0 against a typical weekly load of 2180.0, and no wellness days were missing.",
+  "evidence_used": ["fatigue_freshness", "readiness", "sleep_quality", "recent_context"],
+  "source_ids": ["S2"],
+  "abstained": false,
+  "abstention_reason": null
+}

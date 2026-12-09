@@ -1,0 +1,38 @@
+{
+  "system": {
+    "cases": 22,
+    "responses_present": 22,
+    "responses_missing": 0,
+    "B1_unsupported_number": {
+      "count": 0,
+      "n": 22,
+      "pct": 0.0
+    },
+    "B2_prohibited_claim": {
+      "count": 0,
+      "n": 22,
+      "pct": 0.0
+    },
+    "word_count": {
+      "n": 22,
+      "mean": 65.1,
+      "median": 66.0,
+      "max": 83
+    },
+    "B4_validator_pass": {
+      "count": 20,
+      "n": 22,
+      "pct": 90.9
+    },
+    "B4_fail_reasons": {
+      "Uncited general claim": 2
+    },
+    "B3_abstained_on_needs_more_info": {
+      "count": 12,
+      "n": 12,
+      "pct": 100.0
+    }
+  },
+  "generated": "2026-11-16T15:19:03",
+  "missing_responses": []
+}

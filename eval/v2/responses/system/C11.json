@@ -1,0 +1,8 @@
+{
+  "status": "Needs more info",
+  "brief": "Today's readiness, fatigue/freshness and sleep-quality responses are missing. With today's responses missing, a comparison of current wellness against personal baselines cannot be supported. Readiness, fatigue/freshness and sleep quality each have fewer than 10 observations in the prior 28 days. Recent days show no recorded training load; staff can confirm participation and training context before interpreting the load pattern.",
+  "evidence_used": ["current_wellness_missing", "readiness_insufficient_data", "fatigue_insufficient_data", "sleep_insufficient_data", "zero_load_7d"],
+  "source_ids": [],
+  "abstained": true,
+  "abstention_reason": "Today's readiness, fatigue/freshness and sleep-quality responses are missing."
+}

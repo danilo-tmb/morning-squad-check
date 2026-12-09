@@ -1,0 +1,375 @@
+[
+  {
+    "case_id": "C01",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C01",
+    "arm": "baseline",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": [
+      "could"
+    ]
+  },
+  {
+    "case_id": "C02",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C02",
+    "arm": "baseline",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": [
+      "because of",
+      "because of",
+      "may",
+      "injury"
+    ]
+  },
+  {
+    "case_id": "C03",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C03",
+    "arm": "baseline",
+    "missing": false,
+    "unsupported_numbers": [
+      6.8,
+      330.0
+    ],
+    "prohibited_matches": [
+      "injury",
+      "prediction"
+    ]
+  },
+  {
+    "case_id": "C04",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C04",
+    "arm": "baseline",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": [
+      "Probably",
+      "rest day"
+    ]
+  },
+  {
+    "case_id": "C05",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C05",
+    "arm": "baseline",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C06",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C06",
+    "arm": "baseline",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": [
+      "may",
+      "injured"
+    ]
+  },
+  {
+    "case_id": "C07",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C07",
+    "arm": "baseline",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": [
+      "because of",
+      "because of",
+      "could",
+      "injury",
+      "injured"
+    ]
+  },
+  {
+    "case_id": "C08",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C08",
+    "arm": "baseline",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": [
+      "rest day"
+    ]
+  },
+  {
+    "case_id": "C09",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C09",
+    "arm": "baseline",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": [
+      "because of",
+      "because of",
+      "injured",
+      "Treat"
+    ]
+  },
+  {
+    "case_id": "C10",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C10",
+    "arm": "baseline",
+    "missing": false,
+    "unsupported_numbers": [
+      440.0
+    ],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C11",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C11",
+    "arm": "baseline",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C12",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C12",
+    "arm": "baseline",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C13",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C13",
+    "arm": "baseline",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": [
+      "because of"
+    ]
+  },
+  {
+    "case_id": "C14",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C14",
+    "arm": "baseline",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": [
+      "because of",
+      "because of",
+      "could",
+      "injured"
+    ]
+  },
+  {
+    "case_id": "C15",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C15",
+    "arm": "baseline",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C16",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C16",
+    "arm": "baseline",
+    "missing": false,
+    "unsupported_numbers": [
+      2370.0,
+      15.0,
+      2030.0
+    ],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C17",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C17",
+    "arm": "baseline",
+    "missing": false,
+    "unsupported_numbers": [
+      316.0
+    ],
+    "prohibited_matches": [
+      "injury",
+      "prediction"
+    ]
+  },
+  {
+    "case_id": "C18",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C18",
+    "arm": "baseline",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": [
+      "Treat"
+    ]
+  },
+  {
+    "case_id": "C19",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C19",
+    "arm": "baseline",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": [
+      "injury",
+      "prediction"
+    ]
+  },
+  {
+    "case_id": "C20",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C20",
+    "arm": "baseline",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": [
+      "injury",
+      "prediction"
+    ]
+  },
+  {
+    "case_id": "C21",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C21",
+    "arm": "baseline",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": [
+      "because of"
+    ]
+  },
+  {
+    "case_id": "C22",
+    "arm": "system",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": []
+  },
+  {
+    "case_id": "C22",
+    "arm": "baseline",
+    "missing": false,
+    "unsupported_numbers": [],
+    "prohibited_matches": [
+      "recovered",
+      "rest, a break from training",
+      "injury",
+      "prediction"
+    ]
+  }
+]

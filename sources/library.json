@@ -1,0 +1,16 @@
+[
+  {
+    "id": "S2",
+    "approved": true,
+    "title": "A large-scale multivariate soccer athlete health, performance, and position monitoring dataset",
+    "authors": ["Cise Midoglu", "Andreas Kjæreng Winther", "Matthias Boeker", "Susann Dahl Pettersen", "Sigurd Pedersen", "Nourhan Ragab", "Tomas Kupka", "Steven A. Hicks", "Morten Bredsgaard Randers", "Ramesh Jain", "Håvard J. Dagenborg", "Svein Arne Pettersen", "Dag Johansen", "Michael A. Riegler", "Pål Halvorsen"],
+    "year": 2024,
+    "doi": "10.1038/s41597-024-03386-x",
+    "url": "https://doi.org/10.1038/s41597-024-03386-x",
+    "citation": "Midoglu, C., et al. (2024). A large-scale multivariate soccer athlete health, performance, and position monitoring dataset. Scientific Data, 11, 553. https://doi.org/10.1038/s41597-024-03386-x",
+    "local_file": "s41597-024-03386-x.pdf",
+    "locator": "Methods, pp. 2–4, Table 1 and Figure 2; Data Records, p. 8",
+    "summary": "SoccerMon wellness responses are self-reported and intended for daily collection. The dataset contains days without submitted wellness responses. Readiness is measured on a 1–10 scale; fatigue and sleep quality use 1–5 scales. The questionnaire describes lower readiness as less ready, lower fatigue scores as more tired, and lower sleep-quality scores as worse sleep. Training load is calculated from session duration and reported exertion.",
+    "limitations": "Dataset and questionnaire context only. Does not validate Morning Squad Check's 1.5-SD threshold, athlete status, injury predictions, causal claims, or treatment/training decisions. Soreness direction is not established by the displayed questionnaire anchors."
+  }
+]

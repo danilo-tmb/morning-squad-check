@@ -1,0 +1,7 @@
+Yes, but because of missing data, not because of a worrying trend.
+
+- No wellness answers (readiness, fatigue, sleep, soreness) in the whole 28 days or today.
+- No load logged at all from Dec 11 to Dec 31.
+- Load is exactly 0 for the last 8 days, including today.
+
+So there is no baseline to compare against, and the zeros may mean rest, holiday, injury, or simply no logging. Staff should check with the player and confirm her status and whether the data is being recorded before making any training decision.

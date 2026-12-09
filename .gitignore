@@ -1,0 +1,28 @@
+# Secrets (never commit)
+.env
+*.env
+secrets*
+*.key
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Local app output
+decision_log.csv
+
+# Local tool folders
+.home/
+.agents/
+
+# Large files (videos are linked from the README instead)
+*.mp4
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

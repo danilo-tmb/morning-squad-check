@@ -1,0 +1,5 @@
+Probably not urgent, but the data is too thin to say for sure.
+
+Today's scores (readiness 6, fatigue 2, sleep 3, soreness 2) and load (300) are within her range from the last 11 days. The only small change is fatigue at 2, while her recent days were mostly 3.
+
+The bigger issue is data quality. Before March 21 there are no wellness entries and all loads are 0, which likely means missing data, not rest. With only 11 real days, her baseline is weak. I'd mark her "needs more info" and do a quick check-in.

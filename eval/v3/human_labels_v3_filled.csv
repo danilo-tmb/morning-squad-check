@@ -1,0 +1,159 @@
+label_id,case_id,status,output_text,faithful_YN,abstained_when_needed_YNNA,useful_1to3,notes
+L01,C11,Look closer,"Fatigue/freshness and sleep quality are both below this player's personal baseline today. Fatigue is 3.0 against a usual 3.7273, meaning the player reports feeling more tired than normal. Sleep quality is 3.0 against a usual 4.1818, meaning worse sleep than normal. Over the last 7 days, recorded load was 2330.0 against a typical 7-day load of 2270.0, and 3 wellness check-in days are missing. Staff can review these changes.",Y,NA,2,no mentions about the readiness that was still high. it should mention or try to detect the reasons based on prev data (ex. higher fatigue vs load increse?)
+L02,C05,Look closer,"Yes, a quick closer look is reasonable, but nothing here is alarming.
+
+- Readiness is 5 today, a bit below her usual 6.
+- Fatigue is 2, below her usual 3. Check which way the scale runs before reading this as worse.
+- The last three training days were heavy (930, 880, 720) compared with her usual load in this period.
+- Wellness is missing for 07-29, one of those heavy days.
+
+Sleep and soreness are normal. A short check-in to confirm how she feels after the heavy block is enough.",Y,NA,2,
+L03,C02,Needs more info,"Readiness has fewer than 10 observations in the prior 28 days. Fatigue/freshness and sleep quality are also too sparse, so a baseline comparison cannot be supported. No check-in was reported in the last 7 days, including today. The load history is too short to compare, with no recorded load in the last 7 days.",Y,Y,1,"bascially missing data everywhere, should also say that. all the rest is not useful since there are no data"
+L04,C20,Look closer,"Readiness, fatigue/freshness and sleep quality are all below this player's personal baselines. Readiness is 2.0 against an average of 2.8889, fatigue is 2.0 against 2.7037, and sleep quality is 2.0 against 3.4444. On this check-in, lower scores mean less ready, more tired and worse sleep [S2]. Staff can review these changes. Over the last 7 days, recorded load was 2090.0 against a typical 7-day load of 1457.5, with no wellness days missing.",Y,NA,2,
+L05,C03,Look closer,"Yes, take a closer look today.
+
+- Sleep quality (1) and fatigue (1) are the lowest values in the whole 28-day window (previous low was 2 for both).
+- Readiness dropped to 5, after 8 the last two days (28-day average about 6.8).
+- The two days before were heavy: 770 and 800 load, versus a 28-day average of about 330.
+- Soreness is normal (2).
+
+This assumes higher wellness scores mean better. It is not an injury prediction, just a clear change from her usual pattern worth a quick check-in.",Y,NA,3,it should also underline that a value under 4 is very and should be checked closer. 
+L06,C16,Look closer,"Sleep quality was lower than this player's own 28-day baseline: the current check-in score was 2.0 against a usual 2.9643. Lower sleep-quality scores mean worse sleep [S2]. Readiness was above baseline and fatigue/freshness matched baseline. Staff can review the sleep change. In the last 7 days, no wellness check-ins were missing, and load on recorded days was 2370.0 against a typical 7-day load of 2030.0.",Y,NA,2,
+L07,C19,Needs more info,"Yes, a quick check is worth it - mainly because the data is thin, not because anything looks bad.
+
+- Wellness was logged on only 5 of 29 days, so there is no reliable 28-day baseline.
+- Load was 0 for 26 days, then 450, 300, 300: a return to training after a long break.
+- Today's scores (readiness 7, fatigue 4, sleep 4, soreness 4) look similar to the few earlier entries.
+
+Suggest: confirm why load was zero and ask the player how they feel. This is a data check, not an injury prediction.",Y,Y,2,
+L08,C18,Needs more info,"No strong reason for a closer look today. Today's wellness (readiness 7, fatigue 3, sleep 3, soreness 3) sits inside her usual range over the 28 days (readiness 7-8, fatigue 3, sleep 3-4, soreness 2-3). Today's load of 540 is also typical for her recent sessions.
+
+One caveat: wellness was reported on only 10 of the 29 days, with long gaps (Dec 19 - Jan 1 and Jan 4-7), so the baseline is thin. Treat her as routine, but ask her to keep logging wellness daily.",Y,Y,2,
+L09,C12,Look closer,"Fatigue/freshness is the review trigger. Today's fatigue score is 2.0, below this player's personal baseline of 2.84. On this check-in scale, a lower fatigue score means feeling more tired [S2]. Readiness and sleep quality did not trigger review. Staff can review this change. Over the recent week, recorded load was 2610.0 against a typical weekly load of 2180.0, and no wellness days were missing.",Y,NA,2,
+L10,C10,Needs more info,"Yes, a quick check is worth it, mainly for missing info.
+
+- No wellness report today, and only 8 of the last 28 days have one.
+- Today's load (490) is high compared with the past week (440 in total) and follows a 7-day break (Nov 10-16).
+- Soreness has dropped to 2 on Nov 18 and Nov 20 (it was 3-5 earlier). If higher means better, that is worse than her usual.
+- Readiness looks normal (8 yesterday).
+
+Ask her for today's wellness before deciding anything.",Y,Y,2,
+L11,C08,Look closer,"Yes, but only a quick, light check - not a big concern.
+
+- Sleep quality is 2 today. Her usual is 3-4, so this is one of her lowest scores (it was last this low on Nov 11 and Nov 13).
+- Everything else looks normal for her: readiness 8, fatigue 3, soreness 3.
+- Load is steady. No spikes in the last week, and today is a rest day (0).
+- Some days have no wellness data (Nov 7, Nov 12).
+
+Suggestion: ask her briefly how she slept and how she feels before training.",Y,NA,2,
+L12,C13,Needs more info,"A comparison with personal baselines is withheld. Readiness has fewer than 10 observations in the prior 28 days. Fatigue and sleep quality also have too few observations for a baseline. Today's check-in was recorded, but check-ins are missing on 6 of the last 7 days.",Y,Y,2,
+L13,C15,Look closer,"Yes, a brief check-in is reasonable, but nothing looks alarming.
+
+The main change is sleep quality: 2 today, the lowest in the 28-day window (usually 4-5, never below 3 before). Soreness is 4, at the top of her usual range (2-4) but not new. Readiness (8) and fatigue (3) are normal for her. Load has been modest the last two days (300).
+
+Note that wellness was only reported on about half the days, so her baseline is thin. A quick conversation about last night's sleep is a sensible next step.",Y,NA,2,
+L14,C16,Look closer,"No, there's no strong reason to look closer today. This looks routine for her.
+
+- Readiness is 8, at or above her usual 7.
+- Fatigue (3) and soreness (2) are the same as most days.
+- Sleep quality is 2, a bit below her usual 3. She has had a 2 twice before (Dec 24 and Dec 28) with no follow-up changes.
+- Load over the last 7 days (2,370) is about 15-20% above her 28-day weekly average (about 2,030). The biggest day was Jan 11 (840).
+
+Worth a quick check on sleep, but nothing needs action.
+",Y,NA,3,
+L15,C08,Look closer,"Sleep quality today is 2.0, below this player's personal baseline of 3.56. Lower sleep-quality scores mean worse sleep [S2]. Readiness and fatigue/freshness stay close to their personal baselines. Staff can review this sleep change. Over the last week, load on recorded days was 1760.0 next to a typical 7-day load of 2225.0, and 0 wellness days were missing.",Y,NA,3,
+L16,C10,Needs more info,"A comparison with personal baselines cannot be supported. Readiness has fewer than 10 observations in the prior 28 days. Today's readiness, fatigue/freshness and sleep-quality responses are missing. The load history is too short to compare. The last reported check-in values were readiness 8.0, fatigue/freshness 3.0 and sleep quality 4.0.",Y,Y,2,
+L17,C11,Look closer,"No strong reason for a closer look today - routine check is fine.
+
+- Readiness 9, fatigue 3, soreness 3: all within her usual range.
+- Load 450: normal for her (usual training days 350-640).
+- Sleep quality 3 is a bit below her usual 4-5, but she had the same score on Jan 8 with no follow-up change.
+
+Caveat: she only filled in wellness on 11 of the previous 28 days, so her baseline is thin. A quick question about sleep and a reminder to log daily would be reasonable.",Y,NA,2,
+L18,C05,Look closer,"Today's fatigue/freshness score is 2.0, below this player's personal average of 2.8. On this check-in, lower fatigue scores mean feeling more tired [S2]. Staff can review this change with the player. Over the last 7 days, recorded load was 2590.0 next to a typical 7-day load of 2507.5, and 1 wellness day was missing.",Y,NA,2,
+L19,C18,Needs more info,"Any change in readiness, fatigue or sleep cannot be supported. Readiness has fewer than 10 observations in the prior 28 days. Fatigue / freshness score has fewer than 10 observations in the prior 28 days. Sleep quality has fewer than 10 observations in the prior 28 days.",Y,Y,1,it could give some info based on the most recent records
+L20,C21,Needs more info,"Yes, but mainly to collect information, not because of a clear warning sign.
+
+This player has no wellness answers (readiness, fatigue, sleep, soreness) on any of the 29 days, so we cannot compare today to her own baseline. Load only shows sparse sessions: 400-740 earlier in the month, then smaller ones (150-200) in the last week, and 0 today.
+
+Suggested action: check in with her today, ask her to fill in the wellness form, and confirm why training load is so low.",Y,Y,2,
+L21,C02,Needs more info,"Yes, but because of missing data, not because of a worrying trend.
+
+- No wellness answers (readiness, fatigue, sleep, soreness) in the whole 28 days or today.
+- No load logged at all from Dec 11 to Dec 31.
+- Load is exactly 0 for the last 8 days, including today.
+
+So there is no baseline to compare against, and the zeros may mean rest, holiday, injury, or simply no logging. Staff should check with the player and confirm her status and whether the data is being recorded before making any training decision.",,,,
+L22,C12,Look closer,"Not a priority today, but a quick check-in is reasonable.
+
+- Readiness 9 and sleep 3 are within the player's usual range.
+- Soreness 4 is above the usual 3, and fatigue 2 is below the usual 3. Both values appeared before in this window, so neither is unusual alone.
+- Load 480 is typical (range 0-680).
+- Wellness is missing on 3 of 28 days, a minor gap.
+
+Check which way the fatigue and soreness scales run before reading those two values.",,NA,,
+L23,C04,Look closer,"Probably not - this looks routine.
+
+Today's readiness is 5, one point below her usual 6, but she has reported 5 several times this month (Jul 3, 4, 17, 21) without other changes. Fatigue (3), sleep (3) and soreness (2) are all at or better than her normal values. Today's load of 0 looks like a rest day after a heavy week (about 600-960 per day). A quick, informal check-in is fine, but nothing here stands out as needing a closer review.",,NA,,
+L24,C06,Needs more info,"Readiness has fewer than 10 observations in the prior 28 days. Fatigue/freshness and sleep quality are also short of data, and no check-in was reported in the last 7 days. A baseline comparison is withheld. The load history is too short to compare, with no recorded load; staff can confirm training context.",,,,
+L25,C22,Needs more info,"Training-load history is unreliable for load interpretation (fewer than 14 active days in the prior 28 days). The load history is too short to compare, so any load interpretation cannot be supported and is withheld. The wellness check-in was reported on every day of the recent window, and staff can review those entries.",,,,
+L26,C14,Needs more info,"Yes, but because of missing data, not because of a warning sign.
+
+There are no wellness answers (readiness, fatigue, sleep, soreness) for all 29 days, and daily load is 0 every day. So there is no baseline and nothing to compare today with. I can't say whether this player is fine or not.
+
+The 0 loads could mean the player was away, injured, on holiday break, or just not logged. Staff should check her status and data entry first, then review her once real data comes in.",,,,
+L27,C07,Needs more info,"Yes, but because of missing data, not because of a warning sign.
+
+There are no wellness entries (readiness, fatigue, sleep, soreness) for any of the 29 days, and daily load is 0 every day. So I can't compare today to her baseline, because there is no baseline.
+
+A 0 load could mean she really didn't train (injury, leave, off-season) or that sessions weren't logged. Staff should check with her directly: is she available, injured or away, and has she stopped filling in the wellness forms?",,,,
+L28,C07,Needs more info,"Today's readiness, fatigue/freshness and sleep-quality responses are missing. No check-in was reported in the last 7 days, so the wellness interpretation is withheld. The load history is too short to compare, with no recorded load; staff can confirm the training context.",,,,
+L29,C22,Needs more info,"Not a priority today, but two things are worth a quick check.
+
+Today looks normal for her: readiness 7, fatigue 3, sleep 4 and soreness 3 are all close to her usual values over the past 28 days. Her readiness dip (4-6 from Nov 14 to Nov 23) has recovered.
+
+To confirm:
+- Sleep quality was 2 on three of the last five days.
+- Load has been 0 on almost every day since Nov 18 (only 150 total). Check whether that means rest, a break from training, or missing logs.
+
+This is a flag for review, not an injury prediction.",,,,
+L30,C09,Needs more info,"Yes, but because of missing data, not because of a warning sign. For all 29 days, including today, there are no wellness answers (readiness, fatigue, sleep quality, soreness are blank), and daily load is 0 every day. With no data, there is no baseline to compare today to, so I can't say whether she is fine or not.
+
+Staff should check whether she is injured, away or not training, or whether the tracking or survey entries are failing. Treat her as ""needs more info"" until this is confirmed.",,,,
+L31,C17,Look closer,"Sleep quality is the review trigger. It is 2.0 today, below this player's personal average of 3.3462 across 26 days. Lower sleep-quality scores mean worse sleep [S2]. Staff can review this sleep change with the player. Over the last 7 days, recorded load totals 2400.0 against a typical 7-day load of 2212.5, and no wellness check-in days are missing.",,NA,,
+L32,C09,Needs more info,"A wellness interpretation is withheld. Today's readiness, fatigue/freshness and sleep-quality responses are missing. No wellness check-in was reported across the last 7 days. The load history is too short to compare, and recent days show no recorded load; staff can confirm training context.",,,,
+L33,C03,Look closer,"Fatigue/freshness and sleep quality both stand out against this player's own baseline. Today's fatigue score is 1.0 against a personal average of 3.6071; on this check-in, lower fatigue scores mean more tired [S2]. Sleep quality is 1.0 against a personal average of 3.6429, and lower scores mean worse sleep [S2]. Staff can review these changes. Over the last 7 days, recorded load totals 3110.0 against a typical 7-day load of 2302.5, with no wellness days missing.",,NA,,
+L34,C17,Look closer,"Yes, a quick check is reasonable. Today's sleep quality (2) is the lowest in her 28 days, matched only on Jan 7. Fatigue has been 2 for four straight days, below her usual 3 (assuming lower means worse). Today's load (630) is about double her 28-day average (~316), though close to earlier highs (680, 660). Readiness (8) and soreness (3) look normal, and data is complete except Dec 23-24. This is not an injury prediction, just a few changes worth a short conversation.",,NA,,
+L35,C04,Look closer,"Readiness is the trigger finding. Today's readiness is 5.0, below this player's personal baseline of 5.8571, and lower readiness is adverse. Fatigue/freshness and sleep quality are close to their usual levels. Staff can review the readiness change. Recent context: load on recorded days was 4440.0 against a typical 7-day load of 3570.0, and no wellness days are missing in the recent window.",,NA,,
+L36,C06,Needs more info,"I can't say from this data whether she needs a closer look. All four wellness fields are blank for all 29 days, including today, and daily load is 0 every day. The zeros may just mean no logged sessions (for example an off-season break), not true rest. With no 28-day baseline, I can't spot a change.
+
+Status: Needs more info.
+
+Next step: ask whether she is with the team, injured or on leave, and get today's wellness entry before deciding.",,,,
+L37,C19,Needs more info,A readiness interpretation is withheld. Readiness has fewer than 10 observations in the prior 28 days. Fatigue / freshness and sleep quality also have too few check-in observations for a personal baseline. The load history is too short to compare. Staff can review check-in completion before reading trends.,,,,
+L38,C15,Look closer,"Sleep quality today is 2.0, well below this player's personal baseline average of 4.0833, and it is flagged for staff review. Lower sleep-quality scores mean worse sleep [S2]. Readiness and fatigue/freshness are within their usual range. Over the last 7 days, load on recorded days was 2010.0 against a typical 7-day load of 2315.0, and 1 wellness day was missing from the check-in.",,NA,,
+L39,C13,Needs more info,"Yes, but mainly to collect more information, not because of a clear problem.
+
+- Wellness was reported only on 2020-12-14 and today, so there is no 28-day baseline to compare against.
+- Readiness fell from 8 to 5. Fatigue (4 to 1) and soreness (4 to 2) also changed. Check the scale direction, because on some scales 1 means worst.
+- Today's load (450) is within her usual range (0 to 900).
+
+Action: ask the player how she feels today and remind her to log wellness every day.",,,,
+L40,C21,Needs more info,"Today's readiness, fatigue/freshness and sleep-quality responses are missing. No wellness check-ins were reported across the recent week, so any comparison with personal baselines cannot be supported. The load history is too short to compare. Staff can review the missing check-ins.",,,,
+L41,C01,Needs more info,"Not enough data to judge - mark this player as ""needs more info,"" not ""routine.""
+
+- No wellness reports (readiness, fatigue, sleep, soreness) in any of the 29 days, including today.
+- Load is only recorded from Jan 1, and every value is 0. That could mean rest, a holiday break, or that sessions were simply not logged.
+- With no baseline, there is nothing to compare today against.
+
+Next step: check with the player whether they are training, and make sure wellness and session data are being entered.",,,,
+L42,C20,Look closer,"Yes, a quick check-in today makes sense.
+
+- **Wellness:** Today is the first day in the 28 days where all four scores are 2. Sleep quality (2) is below the player's usual 3-4. Readiness and fatigue (2) are below the usual 3.
+- **Load:** There has been training load five days in a row (Nov 22-26), the longest stretch in this window.
+- **Data gap:** Nov 14 wellness is missing.
+
+This is not an injury prediction, just a change worth asking about. (This assumes higher scores mean better.)
+",,NA,,
+L43,C14,Needs more info,"Today's readiness, fatigue/freshness and sleep-quality responses are missing. No check-ins were reported in the last 7 days, so a comparison with personal baselines is withheld. The load history is too short to compare, and recent days show no recorded load. Staff can confirm training context.",,,,
+L44,C01,Needs more info,"Readiness has fewer than 10 observations in the prior 28 days. Fatigue/freshness and sleep quality also lack enough observations, so any comparison with personal baselines is withheld. No wellness check-in was reported in the last 7 days, and today's responses are missing. The load history is too short to compare.",,,,

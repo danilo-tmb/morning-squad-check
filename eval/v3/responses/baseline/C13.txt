@@ -1,0 +1,7 @@
+Yes, but mainly to collect more information, not because of a clear problem.
+
+- Wellness was reported only on 2020-12-14 and today, so there is no 28-day baseline to compare against.
+- Readiness fell from 8 to 5. Fatigue (4 to 1) and soreness (4 to 2) also changed. Check the scale direction, because on some scales 1 means worst.
+- Today's load (450) is within her usual range (0 to 900).
+
+Action: ask the player how she feels today and remind her to log wellness every day.

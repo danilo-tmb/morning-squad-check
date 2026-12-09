@@ -1,0 +1,8 @@
+{
+  "status": "Look closer",
+  "brief": "Sleep quality was lower than this player's own 28-day baseline: the current check-in score was 2.0 against a usual 2.9643. Lower sleep-quality scores mean worse sleep [S2]. Readiness was above baseline and fatigue/freshness matched baseline. Staff can review the sleep change. In the last 7 days, no wellness check-ins were missing, and load on recorded days was 2370.0 against a typical 7-day load of 2030.0.",
+  "evidence_used": ["sleep_quality", "readiness", "fatigue_freshness", "recent_context"],
+  "source_ids": ["S2"],
+  "abstained": false,
+  "abstention_reason": null
+}

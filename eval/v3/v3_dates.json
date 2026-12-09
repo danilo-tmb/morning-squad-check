@@ -1,0 +1,30 @@
+{
+  "purpose": "Run 3 (final) held-out dates; evaluation not run.",
+  "method": "Same as evaluation_date_selection.json: one random.Random(seed), years in order [2020, 2021], 3 dates per year without replacement, sorted. Excludes every date in evaluation_dates.txt and manual_timing_dates.txt plus the development/demo dates.",
+  "seed": 20261205,
+  "excluded_dates": [
+    "2020-02-08",
+    "2020-03-31",
+    "2020-05-19",
+    "2020-06-22",
+    "2020-10-16",
+    "2020-10-31",
+    "2021-01-10",
+    "2021-03-25",
+    "2021-05-14",
+    "2021-06-09",
+    "2021-12-01"
+  ],
+  "eligible_counts": {
+    "2020": 360,
+    "2021": 360
+  },
+  "selected_dates": [
+    "2020-01-08",
+    "2020-07-31",
+    "2020-11-21",
+    "2021-01-11",
+    "2021-01-13",
+    "2021-11-26"
+  ]
+}

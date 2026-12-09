@@ -1,0 +1,7 @@
+date,mode,seconds,minutes,n_picked,picked
+2020-10-31,manual,61,1.0,3,"560cb066 705923a2 82a0cc6a"
+2020-10-31,app,20,0.3,2,"560cb066 bcc03f81"
+2021-01-10,app,38,0.6,3,"705923a2 82a0cc6a d7299614"
+2021-01-10,manual,57,0.9,2,"5cd7a61b 82a0cc6a"
+2021-12-01,manual,51,0.8,4,"0362cdd5 5a3be598 74afe68c ecdbd8ec"
+2021-12-01,app,10,0.2,0,""

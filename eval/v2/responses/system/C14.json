@@ -1,0 +1,8 @@
+{
+  "status": "Look closer",
+  "brief": "Sleep quality was reported at 2.0, below this athlete's personal average of 3.5 over 18 recent days. Lower sleep-quality scores mean worse sleep [S2]. Readiness (6.0) and fatigue (3.0) were both above their personal averages, so sleep is the only finding that stands out today. Staff can review this sleep change and check with the athlete for context.",
+  "evidence_used": ["sleep_quality", "readiness", "fatigue_freshness"],
+  "source_ids": ["S2"],
+  "abstained": false,
+  "abstention_reason": null
+}

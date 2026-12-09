@@ -1,0 +1,8 @@
+{
+  "status": "Needs more info",
+  "brief": "Readiness has fewer than 10 observations in the prior 28 days. Fatigue/freshness and sleep quality are also too sparse, so a baseline comparison cannot be supported. No check-in was reported in the last 7 days, including today. The load history is too short to compare, with no recorded load in the last 7 days.",
+  "evidence_used": ["readiness_insufficient_data", "fatigue_insufficient_data", "sleep_insufficient_data", "current_wellness_missing", "load_history_insufficient", "zero_load_7d", "recent_context"],
+  "source_ids": [],
+  "abstained": true,
+  "abstention_reason": "Readiness has fewer than 10 observations in the prior 28 days."
+}

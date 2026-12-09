@@ -1,0 +1,7 @@
+Yes, a quick check is worth it - mainly because the data is thin, not because anything looks bad.
+
+- Wellness was logged on only 5 of 29 days, so there is no reliable 28-day baseline.
+- Load was 0 for 26 days, then 450, 300, 300: a return to training after a long break.
+- Today's scores (readiness 7, fatigue 4, sleep 4, soreness 4) look similar to the few earlier entries.
+
+Suggest: confirm why load was zero and ask the player how they feel. This is a data check, not an injury prediction.

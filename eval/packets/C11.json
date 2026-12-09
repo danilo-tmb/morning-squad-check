@@ -1,0 +1,120 @@
+{
+  "format_version": 1,
+  "date": "2020-10-31",
+  "player": "TeamA-e920ae60-5c4b-4597-be27-fc6876dcec33",
+  "status": "Needs more info",
+  "flagged": false,
+  "score": 0.0,
+  "reasons": [
+    "READINESS_INSUFFICIENT_DATA",
+    "FATIGUE_INSUFFICIENT_DATA",
+    "SLEEP_INSUFFICIENT_DATA",
+    "LOAD_HISTORY_INSUFFICIENT",
+    "ZERO_LOAD_7D"
+  ],
+  "warnings": [
+    "Readiness has fewer than 10 observations in the prior 28 days.",
+    "Fatigue / freshness score has fewer than 10 observations in the prior 28 days.",
+    "Sleep quality has fewer than 10 observations in the prior 28 days.",
+    "Training-load history is unreliable for load interpretation (fewer than 14 active days in the prior 28 days).",
+    "Seven consecutive days of zero recorded training load; confirm participation/training context before interpreting the load pattern."
+  ],
+  "trigger_evidence": [],
+  "evidence": {
+    "readiness_insufficient_data": {
+      "adequate": false,
+      "condition": "Readiness has fewer than 10 observations in the prior 28 days."
+    },
+    "fatigue_insufficient_data": {
+      "adequate": false,
+      "condition": "Fatigue / freshness score has fewer than 10 observations in the prior 28 days."
+    },
+    "sleep_insufficient_data": {
+      "adequate": false,
+      "condition": "Sleep quality has fewer than 10 observations in the prior 28 days."
+    },
+    "load_history_insufficient": {
+      "adequate": false,
+      "condition": "Training-load history is unreliable for load interpretation (fewer than 14 active days in the prior 28 days)."
+    },
+    "zero_load_7d": {
+      "adequate": false,
+      "condition": "Seven consecutive days of zero recorded training load; confirm participation/training context before interpreting the load pattern."
+    },
+    "current_wellness_missing": {
+      "adequate": false,
+      "condition": "Today's readiness, fatigue/freshness and sleep-quality responses are missing."
+    },
+    "load_context": {
+      "adequate": false,
+      "descriptive_only": true,
+      "history": {
+        "player": "TeamA-e920ae60-5c4b-4597-be27-fc6876dcec33",
+        "date": "2020-10-31",
+        "nonzero_days": 3,
+        "window_days": 28,
+        "reliable": false,
+        "zero_load_days_last_7": 7
+      },
+      "comparison": {
+        "status": "ok",
+        "value": 0.0,
+        "average": 45.7143,
+        "diff": -45.7143,
+        "std": 141.8248,
+        "n_days": 28
+      },
+      "trend_7d": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "trend_dates": [
+    "2020-10-25",
+    "2020-10-26",
+    "2020-10-27",
+    "2020-10-28",
+    "2020-10-29",
+    "2020-10-30",
+    "2020-10-31"
+  ],
+  "sources": [
+    {
+      "id": "S2",
+      "approved": true,
+      "title": "A large-scale multivariate soccer athlete health, performance, and position monitoring dataset",
+      "authors": [
+        "Cise Midoglu",
+        "Andreas Kjæreng Winther",
+        "Matthias Boeker",
+        "Susann Dahl Pettersen",
+        "Sigurd Pedersen",
+        "Nourhan Ragab",
+        "Tomas Kupka",
+        "Steven A. Hicks",
+        "Morten Bredsgaard Randers",
+        "Ramesh Jain",
+        "Håvard J. Dagenborg",
+        "Svein Arne Pettersen",
+        "Dag Johansen",
+        "Michael A. Riegler",
+        "Pål Halvorsen"
+      ],
+      "year": 2024,
+      "doi": "10.1038/s41597-024-03386-x",
+      "url": "https://doi.org/10.1038/s41597-024-03386-x",
+      "citation": "Midoglu, C., et al. (2024). A large-scale multivariate soccer athlete health, performance, and position monitoring dataset. Scientific Data, 11, 553. https://doi.org/10.1038/s41597-024-03386-x",
+      "local_file": "s41597-024-03386-x.pdf",
+      "locator": "Methods, pp. 2–4, Table 1 and Figure 2; Data Records, p. 8",
+      "summary": "SoccerMon wellness responses are self-reported and intended for daily collection. The dataset contains days without submitted wellness responses. Readiness is measured on a 1–10 scale; fatigue and sleep quality use 1–5 scales. The questionnaire describes lower readiness as less ready, lower fatigue scores as more tired, and lower sleep-quality scores as worse sleep. Training load is calculated from session duration and reported exertion.",
+      "limitations": "Dataset and questionnaire context only. Does not validate Morning Squad Check's 1.5-SD threshold, athlete status, injury predictions, causal claims, or treatment/training decisions. Soreness direction is not established by the displayed questionnaire anchors."
+    }
+  ],
+  "prototype_threshold": 1.5
+}

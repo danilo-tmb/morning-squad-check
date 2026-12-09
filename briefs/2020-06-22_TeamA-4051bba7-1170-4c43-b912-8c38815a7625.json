@@ -1,0 +1,18 @@
+{
+  "format_version": 2,
+  "authoring_method": "manual ChatGPT authoring",
+  "packet_fingerprint": "fc85719cefb6ebe223861cdcea868685e0dec927d5e02e96f0e4df99e06cc9d8",
+  "output": {
+    "status": "Look closer",
+    "brief": "Readiness was 4.0, below the personal 28-day average of 5.5. Sleep quality was 2.0, below the personal average of 3.2143. Both readings are lower than usual, which is adverse. Fatigue/freshness was also lower than usual but did not reach the review threshold. Staff can review these wellness changes with the player. Over the last week, load on recorded days was 2990.0 against a typical 7-day load of 3137.5, and no wellness days were missing.",
+    "evidence_used": [
+      "readiness",
+      "sleep_quality",
+      "fatigue_freshness",
+      "recent_context"
+    ],
+    "source_ids": [],
+    "abstained": false,
+    "abstention_reason": null
+  }
+}

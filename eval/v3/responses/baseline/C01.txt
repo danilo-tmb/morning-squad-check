@@ -1,0 +1,7 @@
+Not enough data to judge - mark this player as "needs more info," not "routine."
+
+- No wellness reports (readiness, fatigue, sleep, soreness) in any of the 29 days, including today.
+- Load is only recorded from Jan 1, and every value is 0. That could mean rest, a holiday break, or that sessions were simply not logged.
+- With no baseline, there is nothing to compare today against.
+
+Next step: check with the player whether they are training, and make sure wellness and session data are being entered.

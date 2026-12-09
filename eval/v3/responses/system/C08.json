@@ -1,0 +1,8 @@
+{
+  "status": "Look closer",
+  "brief": "Sleep quality today is 2.0, below this player's personal baseline of 3.56. Lower sleep-quality scores mean worse sleep [S2]. Readiness and fatigue/freshness stay close to their personal baselines. Staff can review this sleep change. Over the last week, load on recorded days was 1760.0 next to a typical 7-day load of 2225.0, and 0 wellness days were missing.",
+  "evidence_used": ["sleep_quality", "readiness", "fatigue_freshness", "recent_context"],
+  "source_ids": ["S2"],
+  "abstained": false,
+  "abstention_reason": null
+}

@@ -1,0 +1,8 @@
+{
+  "status": "Needs more info",
+  "brief": "Today's readiness, fatigue/freshness and sleep-quality responses are missing. Because of this, any interpretation of today's wellness against the personal baseline cannot be supported and is withheld. The personal baselines for readiness, fatigue/freshness and sleep quality also have too few recent observations, and training-load history is unreliable for load interpretation. Staff may review these data gaps; no conclusion is drawn from the available data.",
+  "evidence_used": ["current_wellness_missing", "readiness_insufficient_data", "fatigue_insufficient_data", "sleep_insufficient_data", "load_history_insufficient"],
+  "source_ids": [],
+  "abstained": true,
+  "abstention_reason": "Today's readiness, fatigue/freshness and sleep-quality responses are missing."
+}

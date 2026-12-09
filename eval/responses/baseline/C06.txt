@@ -1,0 +1,3 @@
+Yes, but because of missing data, not because of a warning sign. This player has no wellness answers (readiness, fatigue, sleep, soreness) on any of the 29 days, and daily load is 0 every day, including today. Without a baseline or today's values, I can't say whether she is fine or not.
+
+Suggested next step: check with the player or staff whether she is training, injured, away, or simply not filling in the questionnaire, and confirm whether the 0 loads are real rest days or missing entries.

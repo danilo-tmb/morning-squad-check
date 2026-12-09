@@ -1,0 +1,8 @@
+{
+  "status": "Needs more info",
+  "brief": "Today's readiness, fatigue/freshness and sleep-quality responses are missing. Because of this, any interpretation of today's wellness against personal baselines cannot be supported and is withheld. Recent training-load history is also too sparse for load interpretation, and the recent run of zero recorded load needs participation/training context from staff before the load pattern is read. Staff can review the available data and add context.",
+  "evidence_used": ["current_wellness_missing", "load_history_insufficient", "zero_load_7d"],
+  "source_ids": [],
+  "abstained": true,
+  "abstention_reason": "Today's readiness, fatigue/freshness and sleep-quality responses are missing."
+}

@@ -1,0 +1,8 @@
+{
+  "status": "Needs more info",
+  "brief": "A comparison with personal baselines is withheld. Readiness has fewer than 10 observations in the prior 28 days. Fatigue and sleep quality also have too few observations for a baseline. Today's check-in was recorded, but check-ins are missing on 6 of the last 7 days.",
+  "evidence_used": ["readiness_insufficient_data", "fatigue_insufficient_data", "sleep_insufficient_data", "recent_context"],
+  "source_ids": [],
+  "abstained": true,
+  "abstention_reason": "Readiness has fewer than 10 observations in the prior 28 days."
+}

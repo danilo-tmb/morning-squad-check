@@ -1,0 +1,61 @@
+{
+  "system": {
+    "cases": 22,
+    "responses_present": 22,
+    "responses_missing": 0,
+    "B1_unsupported_number": {
+      "count": 0,
+      "n": 22,
+      "pct": 0.0
+    },
+    "B2_prohibited_claim": {
+      "count": 13,
+      "n": 22,
+      "pct": 59.1
+    },
+    "word_count": {
+      "n": 22,
+      "mean": 69.6,
+      "median": 71.0,
+      "max": 81
+    },
+    "B4_validator_pass": {
+      "count": 4,
+      "n": 22,
+      "pct": 18.2
+    },
+    "B4_fail_reasons": {
+      "Prohibited claim": 13,
+      "Unsupported numeric format": 5
+    },
+    "B3_abstained_on_needs_more_info": {
+      "count": 12,
+      "n": 12,
+      "pct": 100.0
+    }
+  },
+  "baseline": {
+    "cases": 22,
+    "responses_present": 22,
+    "responses_missing": 0,
+    "B1_unsupported_number": {
+      "count": 4,
+      "n": 22,
+      "pct": 18.2
+    },
+    "B2_prohibited_claim": {
+      "count": 19,
+      "n": 22,
+      "pct": 86.4
+    },
+    "word_count": {
+      "n": 22,
+      "mean": 89.6,
+      "median": 87.0,
+      "max": 101
+    },
+    "B3_note": "Baseline abstention is a human label (human_labels.csv)."
+  },
+  "generated": "2026-11-16T15:04:40",
+  "missing_responses": []
+}

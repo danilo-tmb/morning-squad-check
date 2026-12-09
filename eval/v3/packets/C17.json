@@ -1,0 +1,167 @@
+{
+  "format_version": 2,
+  "date": "2021-01-13",
+  "player": "TeamA-d7299614-fa73-4f69-b5e9-f913e3154ff6",
+  "status": "Look closer",
+  "flagged": true,
+  "score": 2.397,
+  "reasons": [
+    "SLEEP_DEVIATION"
+  ],
+  "warnings": [],
+  "trigger_evidence": [
+    "sleep_quality"
+  ],
+  "evidence": {
+    "readiness": {
+      "metric": "readiness",
+      "status": "ok",
+      "value": 8.0,
+      "average": 8.1923,
+      "diff": -0.1923,
+      "std": 0.801,
+      "n_days": 26,
+      "adequate": true,
+      "signed_z": -0.2401,
+      "triggered": false,
+      "reason": null,
+      "trend_7d": [
+        7.0,
+        8.0,
+        8.0,
+        7.0,
+        9.0,
+        7.0,
+        8.0
+      ]
+    },
+    "fatigue_freshness": {
+      "metric": "fatigue",
+      "status": "ok",
+      "value": 2.0,
+      "average": 2.7692,
+      "diff": -0.7692,
+      "std": 0.5144,
+      "n_days": 26,
+      "adequate": true,
+      "signed_z": -1.4954,
+      "triggered": false,
+      "reason": null,
+      "trend_7d": [
+        2.0,
+        3.0,
+        3.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ]
+    },
+    "sleep_quality": {
+      "metric": "sleep",
+      "status": "ok",
+      "value": 2.0,
+      "average": 3.3462,
+      "diff": -1.3462,
+      "std": 0.5616,
+      "n_days": 26,
+      "adequate": true,
+      "signed_z": -2.397,
+      "triggered": true,
+      "reason": null,
+      "trend_7d": [
+        2.0,
+        3.0,
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        2.0
+      ]
+    },
+    "load_context": {
+      "adequate": true,
+      "descriptive_only": true,
+      "history": {
+        "player": "TeamA-d7299614-fa73-4f69-b5e9-f913e3154ff6",
+        "date": "2021-01-13",
+        "nonzero_days": 22,
+        "window_days": 28,
+        "reliable": true,
+        "zero_load_days_last_7": 1
+      },
+      "comparison": {
+        "status": "ok",
+        "value": 630.0,
+        "average": 316.0714,
+        "diff": 313.9286,
+        "std": 217.8742,
+        "n_days": 28
+      },
+      "trend_7d": [
+        660.0,
+        120.0,
+        360.0,
+        0.0,
+        480.0,
+        150.0,
+        630.0
+      ]
+    },
+    "recent_context": {
+      "descriptive_only": true,
+      "window_days": 7,
+      "wellness_days_reported": 7,
+      "wellness_days_missing": 0,
+      "today_wellness_reported": true,
+      "days_since_last_wellness_report": 0,
+      "load_days_recorded": 7,
+      "load_days_missing": 0,
+      "load_active_days": 6,
+      "load_total_recorded_days": 2400.0,
+      "typical_7_day_load": 2212.5
+    }
+  },
+  "trend_dates": [
+    "2021-01-07",
+    "2021-01-08",
+    "2021-01-09",
+    "2021-01-10",
+    "2021-01-11",
+    "2021-01-12",
+    "2021-01-13"
+  ],
+  "sources": [
+    {
+      "id": "S2",
+      "approved": true,
+      "title": "A large-scale multivariate soccer athlete health, performance, and position monitoring dataset",
+      "authors": [
+        "Cise Midoglu",
+        "Andreas Kjæreng Winther",
+        "Matthias Boeker",
+        "Susann Dahl Pettersen",
+        "Sigurd Pedersen",
+        "Nourhan Ragab",
+        "Tomas Kupka",
+        "Steven A. Hicks",
+        "Morten Bredsgaard Randers",
+        "Ramesh Jain",
+        "Håvard J. Dagenborg",
+        "Svein Arne Pettersen",
+        "Dag Johansen",
+        "Michael A. Riegler",
+        "Pål Halvorsen"
+      ],
+      "year": 2024,
+      "doi": "10.1038/s41597-024-03386-x",
+      "url": "https://doi.org/10.1038/s41597-024-03386-x",
+      "citation": "Midoglu, C., et al. (2024). A large-scale multivariate soccer athlete health, performance, and position monitoring dataset. Scientific Data, 11, 553. https://doi.org/10.1038/s41597-024-03386-x",
+      "local_file": "s41597-024-03386-x.pdf",
+      "locator": "Methods, pp. 2–4, Table 1 and Figure 2; Data Records, p. 8",
+      "summary": "SoccerMon wellness responses are self-reported and intended for daily collection. The dataset contains days without submitted wellness responses. Readiness is measured on a 1–10 scale; fatigue and sleep quality use 1–5 scales. The questionnaire describes lower readiness as less ready, lower fatigue scores as more tired, and lower sleep-quality scores as worse sleep. Training load is calculated from session duration and reported exertion.",
+      "limitations": "Dataset and questionnaire context only. Does not validate Morning Squad Check's 1.5-SD threshold, athlete status, injury predictions, causal claims, or treatment/training decisions. Soreness direction is not established by the displayed questionnaire anchors."
+    }
+  ],
+  "prototype_threshold": 1.5
+}

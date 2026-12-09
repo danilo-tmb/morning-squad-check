@@ -1,0 +1,8 @@
+{
+  "status": "Look closer",
+  "brief": "Readiness, fatigue/freshness and sleep quality are all below this player's personal baselines. Readiness is 2.0 against an average of 2.8889, fatigue is 2.0 against 2.7037, and sleep quality is 2.0 against 3.4444. On this check-in, lower scores mean less ready, more tired and worse sleep [S2]. Staff can review these changes. Over the last 7 days, recorded load was 2090.0 against a typical 7-day load of 1457.5, with no wellness days missing.",
+  "evidence_used": ["readiness", "fatigue_freshness", "sleep_quality", "recent_context"],
+  "source_ids": ["S2"],
+  "abstained": false,
+  "abstention_reason": null
+}

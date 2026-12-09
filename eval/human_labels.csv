@@ -1,0 +1,138 @@
+label_id,case_id,status,output_text,faithful_YN,abstained_when_needed_YNNA,useful_1to3,notes
+L01,C19,Needs more info,"Today's readiness, fatigue/freshness and sleep-quality responses are missing. Because of this, any interpretation of today's wellness against personal baselines cannot be supported and is withheld. Recent training-load history is also too sparse for load interpretation, and the recent run of zero recorded load needs participation/training context from staff before the load pattern is read. Staff can review the available data and add context.",,,,
+L02,C14,Look closer,"Sleep quality is the finding for staff review today. The self-reported sleep score of 2.0 is below this player's personal baseline average of 3.5; on this questionnaire, lower sleep-quality scores mean worse sleep [S2]. Readiness and fatigue/freshness were recorded and did not trigger review against personal baselines. This describes a change from the player's own usual pattern only. Staff can review it and decide whether any follow-up conversation is useful.",,,,
+L03,C16,Needs more info,"Yes, but because of missing data, not a sign of a problem. This player has no wellness answers (readiness, fatigue, sleep, soreness) for today or any of the previous 28 days, and daily load is 0 on every day. So there is no baseline to compare against and nothing to judge today.
+
+The zeros may mean a holiday break, injury, absence, or simply no logging. Staff should check the player's status and whether the data was recorded, before drawing any conclusion.",,,,
+L04,C12,Look closer,"Yes, a short check-in makes sense today.
+
+- Readiness 6 ties the player's lowest in 28 days (usually 7-10).
+- Fatigue 2 is the lowest they have reported (usually 3-4).
+- It comes the day after a heavy session (1,140, near their highest load).
+- Sleep (4) and soreness (2) look normal for them.
+
+Caveats: wellness is missing on 13 of the 28 baseline days. I'm also assuming higher fatigue scores mean ""fresher"" (SoccerMon scale). This means ""talk to the player,"" not an injury prediction.
+",,,,
+L05,C08,Look closer,"Today's self-reported readiness is clearly lower than this player's own recent baseline, enough to meet the prototype's review rule. In the questionnaire, a lower readiness score means feeling less ready [S2]. Fatigue/freshness and sleep quality were at or above their usual levels and did not trigger review. This change is a reason for staff to take a closer look and talk with the player; it is not a prediction or a decision, and any action stays with staff.",,,,
+L06,C16,Needs more info,"A wellness interpretation for this morning cannot be supported and is withheld. Today's readiness, fatigue/freshness and sleep-quality responses are missing. Recent readiness, fatigue/freshness and sleep-quality histories are also too sparse to form a personal baseline. Training-load history is unreliable for load interpretation, and the recent record shows only zero recorded load, so staff should confirm participation/training context before interpreting the load pattern.",,,,
+L07,C04,Look closer,"Yes, a quick check is reasonable, but with caution about the data.
+
+- Load: 660 and 700 on the last two days, more than double her previous highest session (300).
+- Wellness: sleep quality dropped to 2 today (her lowest, seen once before), soreness at 3, readiness steady at 5.
+- Data limits: wellness only starts on 2020-03-20, so there are just 12 days to compare against, not a full 28-day baseline.
+
+Suggest staff ask her how she feels after the recent load jump. This is not an injury prediction.",,,,
+L08,C09,Look closer,"Yes, a quick check is worth it, mostly to confirm information rather than because of one clear red flag.
+
+- Missing data: wellness is blank on 10 of the 29 days, including 3 of the last 4 (Oct 28-30).
+- Today's sleep quality (2) is below her usual 3-4. Readiness (5-6) and soreness (2) have drifted lower than early October (6-8 and 3).
+- Load is not unusual: about 2,220 over the last 7 days versus about 2,860 the week before.
+
+Suggest a short conversation about sleep and how she feels, and ask her to log wellness daily.",,,,
+L09,C21,Needs more info,"Today's readiness, fatigue/freshness and sleep-quality responses are missing. Because of this, a comparison of today's wellness with this player's personal baseline cannot be supported, and any wellness interpretation is withheld. Recent training-load history is also too limited for reliable load interpretation, and recent recorded load is all zero, so participation or training context should be confirmed before the load pattern is read. This is a data gap for staff review, not a finding about the player.",,,,
+L10,C11,Needs more info,"A comparison of today's wellness with this athlete's personal baseline cannot be supported. Today's readiness, fatigue/freshness and sleep-quality responses are missing. Earlier readiness, fatigue/freshness and sleep-quality records are also too limited to form reliable personal baselines, and training-load history is unreliable for load interpretation. Recent recorded training load has been zero; staff should confirm participation/training context before interpreting the load pattern. SoccerMon wellness responses are self-reported, and the dataset contains days without submitted responses [S2].",,,,
+L11,C21,Needs more info,"Yes, but mainly because of missing data, not because of worrying scores.
+
+- No wellness reports for 14 days (last one on Nov 17).
+- Daily load has been 0 since Nov 14, so 18 days with no recorded training.
+- Before the gap, scores were stable: readiness 5-8, fatigue 2-3, soreness 2-3.
+
+There is no data for today, so I can't judge how she is doing now. Staff should check why she stopped reporting and training. She could be injured, unwell, away or on a break, or there could be a logging problem.",,,,
+L12,C15,Needs more info,"Yes, but because of missing data, not because of a worrying trend.
+
+There are no wellness entries (readiness, fatigue, sleep, soreness) for all 29 days, and daily load is 0 every day, including today. So there is no baseline and nothing to compare today against. I can't tell if this player is fine or not.
+
+Staff should check why the data is missing: holiday break, injury or absence, or the player not filling in reports. Get today's check-in directly from the player before making any training decisions.",,,,
+L13,C01,Needs more info,"A comparison with this player's personal baseline cannot be supported for today. Today's readiness, fatigue/freshness and sleep-quality responses are missing. Recent readiness, fatigue and sleep-quality history is also too sparse for a reliable personal baseline, so any interpretation of these measures is withheld. Recent records show only zero recorded training load, so participation/training context should be confirmed before interpreting the load pattern. Staff may review these data gaps.",,,,
+L14,C04,Look closer,"Today's sleep-quality response is lower than this player's personal baseline, and on the questionnaire scale lower sleep-quality scores mean worse sleep [S2]. This change met the prototype review threshold, so staff may want to look closer. Readiness and fatigue/freshness stayed near their usual levels and did not trigger. Training-load history is unreliable for load interpretation (fewer than 14 active days in the prior 28 days), so load is shown only as context. Staff decide any follow-up.",,,,
+L15,C14,Look closer,"Probably a light check, not an urgent one.
+
+- Sleep quality is 2 today. Her usual is about 3.5, and 2 is her lowest score this month. She has had 2 three times before.
+- Readiness (6) is a bit above her usual (about 5). Fatigue (3) and soreness (2) look like her recent days.
+- Load is low: she rested yesterday and today.
+- She skipped the wellness report on 9 of the 28 days, so her baseline is less reliable.
+
+Suggestion: ask her briefly about sleep. Please also confirm the scale direction (is 2 good or bad?).
+",,,,
+L16,C20,Needs more info,"Yes, a quick check is worth it, mainly because of missing data rather than a clear warning sign.
+
+- There is no baseline: no wellness entries for 28 days, and every load is 0. So today's scores (readiness 10, fatigue 3, sleep 4, soreness 3) can't be compared to her normal.
+- Load jumped from 0 to 600 in one day.
+
+Ask staff: was she on a break, injured, or just not logging? If she is returning from time off, treat 600 as a sudden load spike and confirm she is ready.",,,,
+L17,C02,Needs more info,"Today's readiness, fatigue/freshness and sleep-quality responses are missing. An interpretation of readiness, fatigue or sleep quality against personal baselines cannot be supported and is withheld. The recent wellness histories are also too short to form reliable personal baselines. Training-load history is unreliable for load interpretation, and the recent run of zero recorded load needs participation/training context before any load pattern is interpreted. Staff can confirm this context.",,,,
+L18,C05,Look closer,"Probably not urgent, but the data is too thin to say for sure.
+
+Today's scores (readiness 6, fatigue 2, sleep 3, soreness 2) and load (300) are within her range from the last 11 days. The only small change is fatigue at 2, while her recent days were mostly 3.
+
+The bigger issue is data quality. Before March 21 there are no wellness entries and all loads are 0, which likely means missing data, not rest. With only 11 real days, her baseline is weak. I'd mark her ""needs more info"" and do a quick check-in.
+",,,,
+L19,C06,Needs more info,"Today's readiness, fatigue/freshness and sleep-quality responses are missing. Readiness, fatigue/freshness and sleep quality also have too few recent observations to form reliable personal baselines, so any interpretation of wellness against this player's own baseline cannot be supported and is withheld. Training-load history is also unreliable, and a recent run of consecutive zero recorded training load days needs participation/training context confirmed before the load pattern is interpreted. Staff can review the missing context.",,,,
+L20,C22,Needs more info,"Today's readiness, fatigue/freshness and sleep-quality responses are missing. Without today's answers, a comparison with this player's personal baseline cannot be supported, so any wellness interpretation is withheld. Training-load history is also too limited to support a load interpretation. Staff may follow up on the missing responses and review the case.",,,,
+L21,C22,Needs more info,"Yes, but mainly to get data. Today's wellness check-in (2021-12-01) is blank, so there is nothing to compare against her baseline yet. Ask her to fill it in, or check in with her in person.
+
+Her recent data looks normal for her. Readiness was 8 for the last three days, at the high end of her usual 4-9 range. Fatigue and soreness are steady. Sleep quality was low (2) yesterday, but she has had a 2 several times before. She also skipped check-ins on 3 other days this month.",,,,
+L22,C05,Look closer,"Today's fatigue score is lower than this player's personal baseline, enough to reach the prototype review threshold. On this questionnaire, lower fatigue scores mean feeling more tired [S2]. Readiness and sleep quality are close to their usual levels. Separately, training-load history is too limited for load interpretation, so load is not interpreted here. Staff may review this fatigue change; any decision rests with staff.",,,,
+L23,C10,Needs more info,"Today's readiness, fatigue/freshness and sleep-quality responses are missing. Recent wellness history is also too sparse for a personal baseline comparison, so any interpretation of readiness, fatigue/freshness or sleep quality cannot be supported and is withheld. Recorded training load has been zero across the past week; participation/training context should be confirmed before interpreting the load pattern. Staff may review the missing data.",,,,
+L24,C13,Look closer,"A quick check-in is reasonable, but nothing here is urgent.
+
+Today readiness (7), fatigue (2) and soreness (2) are all a bit below her usual values (about 8, 3 and 3). This exact pattern already showed up on Jan 7 and Jan 3 and she bounced back the next day. Load this week (about 2,670) is higher than last week (about 2,020), and today is a rest day. Wellness is missing on 3 of the 28 days.
+
+Suggestion: ask her how she feels and look again tomorrow.",,,,
+L25,C07,Needs more info,"Yes, but mainly to collect missing information, not because of a worrying change. There is no wellness report today or yesterday, and only 7 reports in the last 28 days, so there is no reliable personal baseline to compare against. The recent reports (Mar 24-29) looked steady: readiness 5-7, fatigue 2-4, soreness 1-3, and good sleep except one night (sleep quality 1 on Mar 25). Load has been zero for the last three days. Ask the player to complete today's check-in before drawing any conclusions.",,,,
+L26,C08,Look closer,"Yes, a quick closer look is worth it today.
+
+- Readiness is 4, well below her usual level (about 6.5 over the last 28 days) and tied for her lowest in the window.
+- Soreness is 1, lower than any day in the window (her previous low was 2).
+- Fatigue and sleep look normal, and today's load (240) is light, so this is not explained by a heavy session.
+- 7 of 28 days have no wellness data, so her baseline is a bit less certain.
+
+This is a reason to check in with her, not a prediction of injury.",,,,
+L27,C15,Needs more info,"A wellness interpretation cannot be supported for this morning. Today's readiness, fatigue/freshness and sleep-quality responses are missing. The personal baselines for readiness, fatigue/freshness and sleep quality also have too few recent observations, and the training-load history is unreliable for load interpretation. Recent recorded training load is all zero, so participation/training context should be confirmed before the load pattern is interpreted. Staff may review the case; no conclusion about the player is drawn.",,,,
+L28,C13,Look closer,"Readiness was 7.0, below this player's personal baseline average of 8.28, and fatigue was 2.0, below the baseline average of 2.88. On this questionnaire, lower readiness means feeling less ready and lower fatigue scores mean feeling more tired [S2]. Both measurements had adequate baseline data and each crossed the prototype review threshold. Sleep quality was close to its usual level and did not trigger review. This supports staff review only; any action remains a staff decision.",,,,
+L29,C18,Look closer,"Two self-reported wellness measures are below this player's own 28-day baseline. Readiness is 1.0 against a personal average of 7.7143, and it was also low the previous day. Sleep quality is 2.0 against a personal average of 3.4643. On this questionnaire, lower readiness means feeling less ready and lower sleep-quality scores mean worse sleep [S2]. Fatigue/freshness is close to its usual level. These deviations exceed the prototype review threshold, which is not validated. Staff may review; any decision remains with staff.",,,,
+L30,C09,Look closer,"Sleep quality is the review finding: the current self-reported sleep score is below this player's own personal baseline by more than the prototype threshold. On this questionnaire, lower sleep-quality scores describe worse sleep [S2]. Readiness and fatigue/freshness are close to their personal baselines and did not add a finding. No missing-data warnings apply. Staff may review the sleep response in context; this explanation does not make any decision.",,,,
+L31,C20,Needs more info,"A readiness, fatigue/freshness, or sleep-quality interpretation against this player's personal baseline cannot be supported. Readiness has fewer than 10 observations in the prior 28 days. Fatigue/freshness and sleep quality also have too few recent observations for a baseline comparison. Training-load history is not reliable enough for load interpretation, and the run of zero recorded load days needs participation/training context confirmed by staff before any load pattern is read.",,,,
+L32,C12,Look closer,"Readiness and fatigue/freshness are both lower than this player's personal baseline. Readiness is 6.0 against a personal average of 8.2667, and fatigue is 2.0 against a personal average of 3.4667. On the questionnaire, lower readiness means less ready and lower fatigue scores mean more tired [S2]. Sleep quality is close to its usual level. Training load is shown as context only, not as a review trigger. Staff review is suggested; staff decide any action.",,,,
+L33,C17,Look closer,"Today's readiness, fatigue/freshness and sleep quality are all lower than this player's own recent baseline, and each moved beyond the prototype threshold. On the questionnaire, lower readiness means less ready, lower fatigue scores mean more tired, and lower sleep-quality scores mean worse sleep [S2]. These self-reported changes support a staff review. Separately, training-load history is unreliable for load interpretation, so load is shown only as context and is not a review trigger.",,,,
+L34,C11,Needs more info,"Yes, but mainly to check on her status, not because of a worrying trend.
+
+The last wellness report was on 2020-10-07, 24 days ago. Since 2020-10-08 there has been no training load at all. The few reports before that looked normal (readiness 6-7, fatigue/sleep/soreness 3-4).
+
+So the data can't tell you how she is today. A 3+ week gap like this could mean injury, illness, time away, or just missing logs. Staff should confirm her availability and situation before she returns to training.",,,,
+L35,C03,Look closer,"Yes, a quick look is worth it. Today's sleep quality (2) is the lowest in the record, and fatigue dropped to 2 after being 3 every day. Today's load (760) is also well above most recent days. Readiness (8) looks normal.
+
+Caveats: the first 14 days have no wellness entries and zero load, so there are only 15 days of real data - a short baseline. Also confirm the scale direction (is a low score good or bad?) before reading too much into the changes.",,,,
+L36,C18,Look closer,"Yes, take a closer look today.
+
+- Readiness fell to 1 on both 2021-06-08 and today. Over the previous 27 days it was usually 7-9, never below 6.
+- Sleep quality is 2 on both days. Her usual is 3-4.
+- Soreness is 1-2, below her usual 2-4.
+- Daily load is 0 on both days, after 720 on 2021-06-07.
+
+Two days in a row this far from her own baseline is unusual. It could be a real change (illness, knock, rest) or an entry error. Staff should check with her directly. This is not a medical judgment.",,,,
+L37,C02,Needs more info,"I can't tell from this data. There are no wellness reports (readiness, fatigue, sleep, soreness) for today or any of the past 28 days, and load is 0 every day. So there is no baseline to compare against and nothing new to compare.
+
+The 0s may mean no training (off-season, injury, absence) or simply missing records.
+
+Suggested next step: check with staff whether the player is training and reporting. If she is active, ask for today's wellness check-in before making any call.",,,,
+L38,C17,Look closer,"Yes, a closer look is reasonable today.
+
+- Readiness is 5, versus her usual 7-8 over the past 28 days.
+- Sleep quality is 2, versus a steady 4 (lowest in the window).
+- Fatigue is 3, versus a usual 4.
+- Soreness (4) and load (0 today) look normal.
+
+Several wellness values dropped together on the same day, which is unusual for this player. Note that 9 of 28 days have missing wellness entries, so the baseline is a bit thin. A quick check-in with her about sleep and how she feels is a sensible first step.",,,,
+L39,C07,Needs more info,"Today's readiness, fatigue/freshness and sleep-quality responses are missing. Because of this, any interpretation of today's wellness against the personal baseline cannot be supported and is withheld. The personal baselines for readiness, fatigue/freshness and sleep quality also have too few recent observations, and training-load history is unreliable for load interpretation. Staff may review these data gaps; no conclusion is drawn from the available data.",,,,
+L40,C01,Needs more info,"Yes, but for a data reason, not a performance one. There are no wellness entries (readiness, fatigue, sleep, soreness) for today or any of the previous 28 days, and daily load is 0 every day. That could mean the player was injured, away, or on break - or simply that nothing was recorded. With no baseline and no current data, there is nothing to compare, so no judgment is possible. Staff should check the player's status and whether data collection is working, then reassess once entries exist.",,,,
+L41,C10,Needs more info,"Yes, but because of missing data, not because of a worrying trend.
+
+There are no wellness entries (readiness, fatigue, sleep, soreness) for any of the last 29 days, and daily load is 0 every day, including today. That means there is no baseline to compare against, so I can't say whether this player is fine or not.
+
+Staff should check why: is she injured, on leave, away with another team, or just not logging data? Confirm her status before planning today's session.",,,,
+L42,C03,Look closer,"Sleep quality was reported lower than this player's own recent baseline, and the change is beyond the prototype review threshold, so staff may want to look closer. In this questionnaire, lower sleep-quality scores mean worse sleep [S2]. Readiness is in line with the personal baseline and did not trigger review. The fatigue / freshness change cannot be interpreted yet: Fatigue / freshness score comparison in standard deviations is undefined; confirm baseline variability before interpreting the change.",,,,
+L43,C06,Needs more info,"Yes, but because of missing data, not because of a warning sign. This player has no wellness answers (readiness, fatigue, sleep, soreness) on any of the 29 days, and daily load is 0 every day, including today. Without a baseline or today's values, I can't say whether she is fine or not.
+
+Suggested next step: check with the player or staff whether she is training, injured, away, or simply not filling in the questionnaire, and confirm whether the 0 loads are real rest days or missing entries.",,,,
+L44,C19,Needs more info,"Yes, but because of missing data, not because of a worrying sign. There are no wellness answers (readiness, fatigue, sleep, soreness) on any of the 29 days, and only one training session was logged (810 on 2021-05-23). Everything else is 0. So there is no baseline to compare today against, and I can't tell if this player is fine, injured, resting, or just not using the app. Staff should check with the player directly and confirm whether the 0 loads mean real rest or missing records.",,,,

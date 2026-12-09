@@ -1,0 +1,8 @@
+{
+  "status": "Needs more info",
+  "brief": "An interpretation of today's wellness cannot be supported. Readiness has fewer than 10 observations in the prior 28 days. Fatigue/freshness and sleep-quality history is also too short, and today's readiness, fatigue/freshness and sleep-quality responses are missing. Training-load history is unreliable for load interpretation, and the recent days with no recorded load need context. Staff can review data completeness before reading any change.",
+  "evidence_used": ["readiness_insufficient_data", "fatigue_insufficient_data", "sleep_insufficient_data", "current_wellness_missing", "load_history_insufficient", "load_context"],
+  "source_ids": [],
+  "abstained": true,
+  "abstention_reason": "Readiness has fewer than 10 observations in the prior 28 days."
+}

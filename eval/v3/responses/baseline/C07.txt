@@ -1,0 +1,5 @@
+Yes, but because of missing data, not because of a warning sign.
+
+There are no wellness entries (readiness, fatigue, sleep, soreness) for any of the 29 days, and daily load is 0 every day. So I can't compare today to her baseline, because there is no baseline.
+
+A 0 load could mean she really didn't train (injury, leave, off-season) or that sessions weren't logged. Staff should check with her directly: is she available, injured or away, and has she stopped filling in the wellness forms?

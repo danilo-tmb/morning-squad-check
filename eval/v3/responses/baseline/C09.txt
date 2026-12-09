@@ -1,0 +1,3 @@
+Yes, but because of missing data, not because of a warning sign. For all 29 days, including today, there are no wellness answers (readiness, fatigue, sleep quality, soreness are blank), and daily load is 0 every day. With no data, there is no baseline to compare today to, so I can't say whether she is fine or not.
+
+Staff should check whether she is injured, away or not training, or whether the tracking or survey entries are failing. Treat her as "needs more info" until this is confirmed.

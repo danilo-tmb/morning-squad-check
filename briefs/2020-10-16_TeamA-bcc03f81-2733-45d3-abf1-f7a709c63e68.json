@@ -1,0 +1,16 @@
+{
+  "format_version": 2,
+  "authoring_method": "manual ChatGPT authoring",
+  "packet_fingerprint": "7abe243db1742546b1aa30ab71c2895e9290d05c4f87bfe82cf2e17a4e6eb6f9",
+  "output": {
+    "status": "Needs more info",
+    "brief": "Today's readiness, fatigue/freshness and sleep-quality responses are missing. A comparison of today's wellness with the personal baseline cannot be supported and is withheld. The last check-in reported readiness 6.0, fatigue/freshness 2.0 and sleep quality 3.0.",
+    "evidence_used": [
+      "current_wellness_missing",
+      "recent_context"
+    ],
+    "source_ids": [],
+    "abstained": true,
+    "abstention_reason": "Today's readiness, fatigue/freshness and sleep-quality responses are missing."
+  }
+}

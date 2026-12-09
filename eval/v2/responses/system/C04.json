@@ -1,0 +1,8 @@
+{
+  "status": "Look closer",
+  "brief": "Sleep quality is the review trigger. The current sleep score is 2.0, below this player's personal baseline average of 3.2727. In the questionnaire, lower sleep-quality scores describe worse sleep [S2]. Readiness and fatigue/freshness did not trigger a finding. Training-load history is unreliable for load interpretation (fewer than 14 active days in the prior 28 days), so load is not interpreted here. Staff can review the sleep change with the player.",
+  "evidence_used": ["sleep_quality", "readiness", "fatigue_freshness", "load_history_insufficient"],
+  "source_ids": ["S2"],
+  "abstained": false,
+  "abstention_reason": null
+}

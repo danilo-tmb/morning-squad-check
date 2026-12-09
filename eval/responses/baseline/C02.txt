@@ -1,0 +1,5 @@
+I can't tell from this data. There are no wellness reports (readiness, fatigue, sleep, soreness) for today or any of the past 28 days, and load is 0 every day. So there is no baseline to compare against and nothing new to compare.
+
+The 0s may mean no training (off-season, injury, absence) or simply missing records.
+
+Suggested next step: check with staff whether the player is training and reporting. If she is active, ask for today's wellness check-in before making any call.
